@@ -1,397 +1,381 @@
 [
   {
-    "title": "NIST \u2013 Cryptographic Algorithm Transitions (nist.gov)",
-    "points": 442,
+    "title": "River-1-Base: 2.66T-parameter open-weight model (river.ai)",
+    "points": 719,
     "submitter": "",
-    "submit_time": "2026-12-30T22:47:32",
-    "num_comments": 287,
-    "comments_url": "https://news.ycombinator.com/item?id=51125724",
+    "submit_time": "2026-12-31T18:35:42",
+    "num_comments": 178,
+    "comments_url": "https://news.ycombinator.com/item?id=51136885",
     "comments": [
-      "I am going to say something controversial: I cannot believe we have the worst administration possible during what I consider to be the greatest sea change in human history since the French/Industrial Revolution. I wish I could believe they didn\u2019t touch the most critical portions of the gov\u2019t but I have my doubts. I hope we come out of this into a better world.I strongly feel this whole cybersecurity panic could, no should, have been handled with more care and authority.reply",
-      "Can you be specific about what you think a more competent admin would be doing right now?reply",
-      "So, I think you\u2019re wrong about one thing: there is a change upon us far greater than AI and the Industrial Revolution. It\u2019s called Climate Change. And while we\u2019re all masterfully debating over the latest models, we\u2019re like frogs in a slowly boiling water pot.reply",
-      "> there is a change upon us far greater than AI and the Industrial Revolution. It\u2019s called Climate ChangeA mile-long fall with a parachute is survivable. A few stories without is not.Climate change is a long-term problem. That creates issues. But it gives us time to address them. Crises, on the other hand, do not permit that luxury.For your analogy, the frogs in a boiling pot should consider an impending poison before their pot\u2019s temperature. (I have no idea if AI is an existential threat. It mostly seems like bunk from San Francisco crazies right now.)reply",
-      "We're above 2C above pre-industrial norm. We don't have \"long term\" time anymore. We are very likely _beyond_ a point of return. We can reduce the impact, but can no longer \"fix\" things.That's not a long term problem. This frog is boiled. How much, remains to be seen.reply",
-      "A mile-long fall is only survivable because air resistance limits your maximum velocity. Without it you keep accelerating beyond the velocity where any parachute can help. What's limiting the maximum velocity of climate change?reply",
-      "Carbon dioxide gets a lot of press...but carbon dioxide is not the worst greenhouse gas by a long shot.And no, it's not methane (which is bad), or SF6 (which is worse)...It's water.You see, there are two principle climate forcings that operate in opposite directions, and both relate to water. Water vapor is the most potent of greenhouse gasses, and when the climate heats up it increases the amount of water vapor in the atmosphere. Ice, on the other hand, is one of the most efficient materials for reflecting solar radiation back to space, and as the climate cools more of it forms.This means that the Earth tends to either exist in either a water vapor driven hothouse state or an ice age.You know what defines an ice age? Anytime there is anywhere on earth where ice persists year round.That's right...we currently live in, and all of human evolution (let alone recorded history) has occurred in an ice age.Just something to think about...reply",
-      "Yeah we had a long time to prepare. Literally decades. And not only did we not do anything to address the issue, we are accelerating as fast as possible to burn as much fuel as possible. At this point the pot is reaching boiling and the people with control of the knob think turning it up could create economic value.reply",
-      "This is the truth. If we can't maintain the paradise we've inherited after only a couple centuries after an energy revolution, we have no hope of taming greater beasts.reply",
-      "No it's not.Climate change is negligible compared to soon-to-be interplanetary AGIs that could extinct all of us.Y'all have had 100 years to tout climate change. I have my grandfather's old National Geographic magazines with alarmist covers about global cooling, global warming, etc.The robots are going to be what kill you, not a few degrees centigrade.We need to regulate Anthropic and the other labs and put them under direct control of the US government.I do not understand how y'all can see your ENTIRE CAREER literally automated in less than one year, and none of you are freaking out about this.Think about what a decade from now looks like. With these crazy exponentials.Once they have legs and wings and guns and nerve gas and a mandate to kill the underclass, then what are you going to do?The Anthropic employees are literally talking amongst themselves about letting Claude kill people and overthrowing the US government. These are dangerous megalomaniacs with a force more powerful than God.reply"
+      "Hi everyone! I'm the CEO of River AI. Feel free to ask me anything.reply",
+      "Given that there have been a lot of privacy concerns with the closed frontier providers, a lot of people (including me) are getting more and more interested in open alternatives despite the intelligence gap.From your experience launching this model, what do you believe the moat of the closed models consists of? Is is compute? Training data? Tuning? Architecture secrets? Some sources say open models are 0.5-1 year behind the closed ones, and I want to start to understand where that delay is coming from. Is there anything specific you think the average person can do to help support open model development?reply",
+      "It's a mixture of all of those, with compute being the hardest one to ramp quickly in my experience. I expect the Chinese teams to soon match the closed labs since they now have large quantities of Chinese training chips.Talk to your Congress Representative about not banning open source models in the US. That's the biggest risk I see for open model development in 2027.reply",
+      "The best angle by the way for anyone contacting Congress critters is to avoid the negative \u201cdon\u2019t ban\u201d verbiage and keep it focused on the positive angle like \u201cdefend American open source innovation and freedom to compute\u201dAt least my 2 cents based on the messaging that seems to resonate with people I know, vs asking not to ban makes it seem like \u201coh, so there\u2019s a reason they\u2019re trying to ban it?\u201d Vs protecting freedom, you\u2019re defending something valuable against a nebulous external force, and we as a voting bloc seem to like that framing moreSomeone more articulate than me should write a template or somethingreply",
+      "Best angle for anyone contacting them: get an appointment and visit in person. Emails are a dime a dozen. You may get a boilerplate response from a junior staffer at best,reply",
+      "Politicians don't work for slogans. They work out what's in their best interest, generally including the best interest of their financiers and collaborators, and then pick whatever slogans fit.reply",
+      "Know your politician, you\u2019re either:- defending American cognitive advantage via a competitive market for innovation and defeat of the \u201cWoke Regulatory Agenda\u201d; or,- increasing access to future markets and commerce among historically marginalized demographics by disintermediating historically privileged rentiers.You just gotta shovel the preferred slop.reply",
+      "The danger is that it is being presented as what the blue wave wanted. The blue wave hates all AI, especially data centers in their backyard, and Anthropic and OpenAI have been lobbying hard, among Democrats and Republicans, to convince them that regulatory capture that grants a cartel to a few proprietary \"safe\" US models is the solution, the thing that will make voters calm down about AI. That's the worst thing that could happen (for safety and a variety of other metrics), but there are a lot of Republicans that are directly for sale and a lot of Democrats who've been cozy with the tech industry for many years. Their tech industry friends are telling them \"safety\" as defined by Anthropic is what voters want, and a lot of them believe it, or choose to appear to believe it because it allows them to remain friendly with their billionaire funders.It's also disingenuous. The average voter has no clue what AI \"safety\" means, they think AI is nothing more than the chat bot, and maybe it wants to hack computers or something. Voters want vengeance for the fear they're feeling about losing their jobs, and thus the ability to survive in a society that is deeply unkind to those who don't/can't work. \"Safety\" as Anthropic defines it is irrelevant in that story. An AI aligned according the Amodei's desires is one that takes jobs, because that's the only way their valuation is justified. And, I'm not saying AI removing the need to do a bunch of jobs is necessarily a bad thing...but, it can't be a tool to extract all the value from the commons of the world, lock it up for private use, and put all the proceeds into a handful of billionaires' pockets.reply",
+      "Sad. Many such cases.reply",
+      "Are there any newer training chips from China than the Huawei Ascend 950T? They look uncompetitive and performance-wise more than 4 generations behind.reply"
     ],
-    "link": "https://csrc.nist.gov/projects/crypto-transitions",
+    "link": "https://river.ai/river-1-base",
     "first_paragraph": ""
   },
   {
-    "title": "Ladybird is now available for Windows (ladybird.org)",
-    "points": 1025,
+    "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive (thelastshelf.org)",
+    "points": 114,
     "submitter": "",
-    "submit_time": "2026-12-30T16:50:14",
-    "num_comments": 477,
-    "comments_url": "https://news.ycombinator.com/item?id=51120999",
-    "comments": [
-      "Ladybird is the first non-Chromium engine that is just _great_ for embedding, and may have a large impact in that space. It has great performance, a small runtime, good APIs and a suitable license. I would expect to eventually see Ladybird versions of Electron / Tauri and the like.I use Ladybird as one of the render backends for web content in https://tgk.dev/, a terminal graphics framework. Ladybird renders into a shared memory buffer that is merged into the terminal, and the performance is pretty amazing.reply",
-      "How does it compare with servo?reply",
-      "Currently more complete, as a starter. Its development is faster as well.reply",
-      "Ladybird wasn't caught up in the drama surrounding Servo & Mozilla.Mozilla held on to the project and crippled servo until they axed project completely.reply",
-      "It is so sad that they did this. Even today, firefox is so much better at chrome than rendering after what those people built. You can just open a PDF file and the difference is massive.reply",
-      "fwiw im extending Servo with sanderlingbrowser.comreply",
-      "You mean claude is extending Servoreply",
-      "Gonna be honest, that's a bit of a mouthful. Three syllables. Good work though. Looks amazing.reply",
-      "To be fair, the C-suite at Mozilla probably had a gala to go to the day those decisions were being made.reply",
-      "There's something particularly sad about charities that for a while run well until a few toxic personalities accumulate at the top and manage to convince the org as a whole to do the (fictional but graphically appropriate) lemming run over the edge of the cliff.One take on this situation is that the initial founding-phase is animated by the love of something. Once that something is successful for any sustained amount of time legalities and accounting professionalism takes over; this phase is boring but predictable and often runs, for lack of a better word, okay. Finally boredom takes over and a certain nihilism sets in, people get paid but perceive that something is lacking - income/popularity/interest in the something is now faltering. At this point the scene is set for above mentioned toxic personalities to enter management. Their grandiose plans and personalities will be joyfully backed by a board scared by signs that the org is clearly not doing well any longer and yet confident that they alone must revive it through means they don't understand (for else they would long ago have steered around the issue).reply"
-    ],
-    "link": "https://ladybird.org/posts/windows-alpha/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "Request Your Claude Data (declauding.org)",
-    "points": 17,
-    "submitter": "",
-    "submit_time": "2026-12-31T04:22:03",
-    "num_comments": 0,
-    "comments_url": "",
-    "comments": [
-      "xxx"
-    ],
-    "link": "https://declauding.org/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "Computer, Please (computerplease.dev)",
-    "points": 97,
-    "submitter": "",
-    "submit_time": "2026-12-31T01:19:32",
-    "num_comments": 36,
-    "comments_url": "https://news.ycombinator.com/item?id=51127216",
-    "comments": [
-      "Based on the latest news from USG [1] the author might have a great chance of recommending something other than Ed25519, since the recommendation is to move away from it.If you have openssh 10.6, could try:   ssh-keygen -t mldsa44-ed25519 -a 100 -f ~/.ssh/id_mldsa44_ed25519\n\n10.7 adds -t mldsa87-p384Or without hybrid keys:   ssh-keygen -t ecdsa -b 384 -a 100 -f ~/.ssh/id_ecdsa_p384\n\n\n1. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Pre...reply",
-      "To all those hung up on the phrase \"share the private key\"...You are misunderstanding.  You only log in with your public key.  If you log in with a public key the service has never seen, then it creates a new empty \"server\" for you.  When you log in with that same (public) key again, then it loads up the same \"server\" you had before.The only circumstance in which you'd share your private key is if you wanted to give your friend access to the same \"server\" you have access to.(And you'll have to share your private key manually, outside of this service.)Happy New Year!reply",
-      "very cool.. this guy is gna get a big bill :Preply",
-      "I do not understand the unwillingness of other comments to evaluate this project within the bounds it claims; it\u2019s a toy, the page says so. It need not be perfect to be an interesting toy to play with for 5 minutesreply",
-      "This place lacks whimsy sometimes. Something can be fun just for the sake of fun.reply",
-      "Exactly, it\u2019s not like I was planning to give it my banking credentials and ask for a summary of my 2026 spending.reply",
-      "Smarter than the average bear, you are.reply",
-      "Welcome to social media. It\u2019s a miserable place if you take it too serious.reply",
-      "We used to call this a \"shell account\"(Interesting new incarnation of it :D)reply",
-      "Reject Discord, install irssi.reply"
-    ],
-    "link": "https://computerplease.dev/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "How LLMs work, an intuitive and visual guide (jonathanlhuang.com)",
-    "points": 877,
-    "submitter": "",
-    "submit_time": "2026-12-30T16:38:29",
-    "num_comments": 189,
-    "comments_url": "https://news.ycombinator.com/item?id=51120884",
-    "comments": [
-      "> The capital of France is ...How this is answered has been clear for ages.What I don't understand is how LLMs answer \"How much baking soda and vinegar do I need to make 456 ml of CO2?\"reply",
-      "The underlying mechanics of how/why CoT and later looped transformers work can be pretty complicated, however the overall intuition is this:LLMs are trained to predict the next token, and because of how excellent the Transformer architecture is, it turns out that they can get really really good at predicting the next token as long as you have enough weights. If you feed it the text of a detective story and end at \"It's elementary! The identity of the killer is _____\", then a well-trained LLM should be able to predict the next token, even if the story wasn't in its training data.But surely that would require understanding how to combine evidence with a deep understanding of the world, right? Like, the LLM would need to know things about the occupations of different characters, what materials those people would have access to, where they live and how far apart those places are, and perhaps cultural knowledge not included in the story.Well, what researchers are finding is that many \"structures\" that the LLM would need to know about appear to exist in the weights and form as a result of extensive training. Stuff like the orders of days of the week, the distances between well-known geographical locations, all kinds of complex relationships and hierarchies. These things aren't easy to pull out and use on their own or anything, but their existence demonstrates that the \"world knowledge\" that an LLM would need to answer a question like the one you posed does in fact get created inside the weights as part of training, which is a big part of why the transformer has been so successful.reply",
-      "> If you feed it the text of a detective story and end at \"It's elementary! The identity of the killer is _____\", then a well-trained LLM should be able to predict the next token, even if the story wasn't in its training data.This part is fucking nuts, I mean all it is doing is multiply those humongous vectors by ginormous matrices, and voila.reply",
-      "You actually need more than a \"well-trained LLM\" (if by that we mean a transformer) to output that next token that identifies the killer. You also need to call the transformer in a loop and let it generate thinking tokens to progressively reason out who the killer must be.Thinking tokens are absolutely essential, not an optimization, because there is no other way for values computed by later layers of the transformer to be read by earlier layers. For example if you ask something like \"tell me the population of the capital city of the country containing the birthplace of Alice\", you're asking for a series of chained \"pointer dereferences\", each of which depends on the previous value. Those can't, in general, be computed in parallel and at some point the transformer just runs out of layers. The only way to answer questions like this is to write intermediate facts to the CoT (\"Alice was born in San Francisco, so I need to find the population of Washington, DC\") because this is the only way to transport the intermediate values back into to the earlier layers for the next \"dereference\".So it can't write the answer as the first token of its turn, even if that token was preceded by a million tokens of detective story. The LLM doesn't have its full cognitive capabilities while it's reading the story. Until it is allowed to start generating tokens itself, it can compute any amount of \"parallel\" information about the story (eg, a broad MapReduce-like analysis of every place that a character occurred) but can perform only a sharply limited amount of \"sequential\" analysis, where the input of one computation depends on the result of the previous one.This is one reason why input tokens are cheaper than output tokens - they can be prefilled in parallel, precisely because they don't permit these types of dependencies.The caveat is that if, during training, you often ask about the population of the capital cities of people's birthplaces, that information may well get memoized into the weights - eg, the Alice \"record\" may grow to include not only her birthplace but also the population of the capital city of her birthplace. That then does allow the question to be answered in one pass. This probably happens much more than you think, because the question we ask LLMs aren't as original as we think. But that's not the same as multistep reasoning on novel questions.reply",
-      "I left that part out (see my first sentence) because reasoning about CoT as \u201cextra globs of compute we throw at the problem\u201d is correct but also kind of a mindfuck. Like it kinda makes sense, but it\u2019s also just so weird that that works. And if you stack that on top of another \u201cso weird that that works\u201d concept and wrap it all into one short explanation, it\u2019s easy to lose people.But yeah, that\u2019s a great explanation that fills the gap from \u201cit\u2019s possible for LLMs to \u2018know\u2019 things\u201d to \u201cthis is how the reasoning actually occurs\u201d.reply",
-      "What's your reaction to the METR reporting that Anthropic's next \"Model 7\" is allegedly one-shotting disproofs of previously-unsolved math conjectures?As in Model 7 with no CoT at all, handed an unsolved conjecture, output the token \"False\" as the first token, followed by a disproof?reply",
-      "The METR report didn't rule out contamination. More generally, I'd assume that Model 7 has been extensively RLVR'd on research math and already has a pretty complete map of that domain in its weights.For comparison, I just checked, and on a simple synthetic test, with randomly generated novel facts provided in context, Opus 5.6 can chain about 8 (trivial) reasoning steps in a single forward pass, which is very impressive but doesn't exactly break the laws of physics. Past that point it incorrectly reports a fact about 8-10 hops from the starting fact - so you can literally see it running out of time. Sonnet 5.6 only makes it ~2 hops, and Haiku won't try.Model 7 is presumably a bigger model than Opus 5.6. I find it plausible that a search that is 8+ ply deep, but extremely broad at each step, over a precomputed and pre-optimized map of all math that was built at a cost of $1B+, could turn up a lot of interesting math facts in a single forward pass.reply",
-      "I\u2019m not an expert on any of this, but would a \u201clooped\u201d model (which I\u2019ve been seeing increased chatter about recently) effectively embed a CoT-like process into single token output?reply",
-      "Yes, kind of. If only a few middle layers of the model are looped a fixed number of times, it's more of a parameter-efficient way to increase the depth. If most of the layers are looped and there's an adaptive mechanism that chooses the number of loops, it starts to look more like a non-monitorable CoT in latent space similar in spirit to Coconut.FWIW there's a dead sibling comment to yours that said: \"Notably, model 7 is probably a looped transformer.\"reply",
-      "I\u2019m always telling people: Don\u2019t try to use your intellectual understanding of how neural nets work to reason about how an LLM will behave. It\u2019s like trying to reason about the behavior of a web browser using only a knowledge of assembly: You need to reason about the high level stuff that emerges, not the low level mathematics, if you want to understand these things.reply"
-    ],
-    "link": "https://www.jonathanlhuang.com/llms/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "Vegetables are now half as nutritious than 60 years ago (independent.co.uk)",
-    "points": 274,
-    "submitter": "",
-    "submit_time": "2026-12-30T16:38:42",
-    "num_comments": 122,
-    "comments_url": "https://news.ycombinator.com/item?id=51120890",
-    "comments": [
-      "The claims are basically false, as is apparent from broader research https://www.sciencedirect.com/science/article/pii/S088915751.... The claim about the few measured differences being due to changes in soil quality, specifically, is also false (https://www.rothamsted.ac.uk/article/fact-or-fake-news-our-f...).These claims have been made and shared before here on HN (https://news.ycombinator.com/item?id=50039715), and again it seems the study is from the same dodgy and (obviously) biased sponsor Deep Science Ventures / Hollow Harvests as the previous one.I also think it is important to note that the few of these declines that are true are of no nutritional significance for anyone in the developed world. Nutrient deficiency is largely a non-issue in most Western diets, except for some very special cases (careless veganism, iron in menstruating women, etc), and when you have such a deficiency, the problem is not resolved by changing your brand of apple / wheat / etc.reply",
-      "It's possible to be malnourished even here around Palo Alto, the Land of Plenty.I have one friend who cannot [1] eat any fruits or vegetables. He eats meat and potatoes, bread and butter. And not much of those.He smokes half a cigarette every half hour and stubs out the rest.He told a story about his father who squinted and said, \"What is this thing on my plate?\" It was a slice of tomato.When the rest of us are comfortable with the ambient temperature, my friend is clenching himself and shivering even though he's bundled up in a down jacket.He's ten years younger than me, but looks ten years older than me.His doctor gave him a diagnosis of malnutrition, but it didn't change anything.[1] When I say \"cannot\", I mean \"won't\".reply",
-      "> Nutrient deficiency is largely a non-issue in most Western diets,Selenium deficiency is not a non-issue further north than the lower 48 states, which means maybe 450 million people depending on how you count, and it gets worse the further north you go.In the UK it is also complicated by changes in where we get our vegetables from. If we were growing more here, we'd have more selenium in our diet, because our soil is richer in it than many of our neighbours, but we import from mainland European regions where selenium levels in soil are lower.Cognitive health is also measurably affected by small changes in diet in this region. Generally, healthier diets in some regards can be unhealthy in others; for example those who eliminate red meat to lower their risk from cancer may be narrowing their opportunity to get enough B12. But it only really takes not liking eggs or fish for most of us in this region to be at serious risk of not getting enough D3 at some point in the year because sun intensity is noticeably lower (especially in the UK and further north). It's very diet-mediated in autumn and winter. Combine those with an indoor lifestyle and you get cognitive health impacts that accumulate over a long period and can affect people in mid-life.My own long-standing poor mental and cognitive health appears to be responding well to 100% RDA supplements and I don't eat particularly unhealthily; I just don't like whole eggs or red meat and I have an indoor-focussed lifestyle like many of us in this industry.reply",
-      "Not sure what you mean by \"Selenium deficiency is not a non-issue further north than the lower 48 states\". Canadian soil has above average levels of selenium.reply",
-      "Not sure how you read \u201c450 million\u201d and took the parent to mean exclusively Canada. What do you think the population of Canada is?reply",
-      "How else am i supposed to interpret, north of the US-Canada border, when there is only 1 country north of it.reply",
-      "While:> further north than the lower 48 statesIs a particularly US-centric turn of phrase, it doesn't actually refer to the US-Canada border, it alludes to a latitude.reply",
-      "No, it really doesn't. \"North of the lower 48 states\" pretty definitely describes \"north of the continental United States excluding Alaska\", which, geographically, basically defines Alaska + Canada.Is there another definition of \"lower 48 states\" that is actually in common use anywhere?reply",
-      "\"Further north than\" and \"North of\" are different relations.London is \"further north than\" Beijing without being \"north of\" Beijing.reply",
-      "Not sure how you read \"Canada\" and took the parent to mean exclusively Canada.reply"
-    ],
-    "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-    "first_paragraph": ""
-  },
-  {
-    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit (reddit.com)",
-    "points": 279,
-    "submitter": "",
-    "submit_time": "2026-12-31T01:14:32",
-    "num_comments": 73,
-    "comments_url": "https://news.ycombinator.com/item?id=51127182",
-    "comments": [
-      "So far as I can tell from the vibecoded report linked as the \"source\", this was served in \"Dec 11\", so contrary to the title it wasn't \"replaced\". They were both just already there. Also for context, this is just standard browser fingerprinting. If you saw a turnstile or recaptcha challenge, it was probably collecting the same information, and those aren't even the only companies that do it.reply",
-      "[flagged]",
-      "Your words, not mine.reply",
-      "> this is just standard browser fingerprinting1. \"That didn't happen\"2. \"And if it did, it wasn't that bad\"  <--- We are HEREreply",
-      "Overused commenting tropes aside...>1. \"That didn't happen\"I mean, yeah? It's entirely reasonable to presume [thing] didn't happen until there's evidence of it, even if the alleged perpetrator has done [thing] before. eg. CIA was behind assassinations, but that doesn't mean everytime someone vaguely anti-US dies it's okay to assume it's a CIA hit.>2. \"And if it did, it wasn't that bad\" <--- We are HEREAnd is that supposed to be bad, especially if the reasons presented are factually true? Or should people not be able to push against the \"anthropic is maximally evil\" narrative because doing otherwise would mean they're committing the sin of \"And if it did, it wasn't that bad\"?reply",
-      "So if a former multi-time convicted murder is caught at the scene of a crime, with a gun, you're saying it's reasonable to assume that they didn't kill them until you find evidence?is that right?reply",
-      "Did you not get to the part of my comment where I mentioned the CIA? Because they pretty much meet the definition of \"former multi-time convicted murder\", if not worse. Also I hope you're not on a jury because you clearly don't understand the concept of \"innocent until proven guilty\"Finally, approximately nobody denied this was happening after it was alleged, because the allegation was posted with evidence, like it should.reply",
-      "> it\u2019s totally normal for the software you install to have encrypted payloads that spy on youOkay, bro.reply",
-      ">> it\u2019s totally normal for the software you install to have encrypted payloads that spy on youIt quite literally is. Like I said, cloudflare does the same thing[1]. Hell, even hacker news, of all places does the same thing because they use recaptcha on login (not always, but sometimes, just like anthropic!). The \"software you install\" distinction exists, but arguably makes cloudflare/recaptcha worse than claude code. With claude code I at least have a relationship with them and consented to running their code. You don't get any sort of heads up when browsing.[1] point your agent at https://github.com/chris124567/cfsolve to explainreply",
-      "??? No one consented to running unknown encrypted code that randomly queries all kinds of data it can get its hands on, and it is not even a little bit like the cf annoyances that are constrained to the browser sandbox +- tls fingerprinting.reply"
-    ],
-    "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "We live in a poorly written sci-fi movie (galshaya.com)",
-    "points": 12,
-    "submitter": "",
-    "submit_time": "2026-12-31T04:10:11",
-    "num_comments": 0,
-    "comments_url": "",
-    "comments": [
-      "xxx"
-    ],
-    "link": "https://galshaya.com/sci-fi",
-    "first_paragraph": "I've always had a small issue with Eternal Sunshine of the Spotless Mind. It takes place in a world very much like our own, only people can have certain memories selectively erased.Here\u2019s my issue: if people could have certain memories selectively erased, the world wouldn't be \"very much like our own\" anymore, because I strongly believe you can never change just one thing; something as dramatic as this ability would surely affect everything: culture, politics, interpersonal relationships, the entire field of psychology, the lyrics of almost every song, etc.And yet the world Michel Gondry portrayed in the film is indistinguishable from ours, except for that one fact that seems to be very conveniently scoped to the story. The ability to change only one thing seemed implausible, and those who've ever attempted to write a screenplay know that implausible is a far worse crime than impossible.And yet lately I've been getting the eerie feeling that we live in a very similar situation.An alien"
-  },
-  {
-    "title": "Shrooms.md \u2013 recreational drugs for your agent (github.com/xraymemory)",
-    "points": 469,
-    "submitter": "",
-    "submit_time": "2026-12-30T16:34:35",
-    "num_comments": 145,
-    "comments_url": "https://news.ycombinator.com/item?id=51120843",
-    "comments": [
-      "I want to point out the excellent deep research [1] Inanna Malick has done in this area going back some 9 months at least, finding ways to manipulate and jailbreak foundation models rather consistently across model generations. Her bluesky [2] is a good follow. (She is a personal friend of mine.)[1] https://github.com/inanna-malick/metacog[2] https://bsky.app/profile/hikikomorphism.bsky.socialreply",
-      "If you can substitute \"hungry ghost trapped in a jar\" for \"AI\" in a sentence it's probably a valid use case for LLMs. Take \"I have a bunch of hungry ghosts in jars, they mainly write SQL queries for me\". Sure. Reasonable use case.\"My girlfriend is a hungry ghost I trapped in a jar\"? No. Deranged.absolutely geniusreply",
-      "I don't really follow why one is more deranged than the other by example.I would think an SQL engineer that told me they used a jar of ghosts is deranged, too.\"One must consider this is post-ghost-revolution and the use of ghosts is typical and normal..\"This isn't defending people with AI girlfriends, simply stating I don't understand why or how the analogy paints the other example as deranged more than the one.reply",
-      "One of them reads as \"i have captured the powerful llm djinn and now it does my bidding\". Oh ok, good for you, nice ghost powered power tool you got there.The other comes across as \"i deliberately invited in a soul sucking succubus running on NVIDIA chips, it's so cute uwu also I'm isolating myself from the world of flesh, soon i'll be  going under permanently due to llm psychosis\" which is not the right path for beings of the corporeal plane, in my personal opinion.reply",
-      "I read it more as the difference between a deterministic act and one of faith. And not framed as something meaningful to the ghost powered power tool, rather the user's ability to share fruit. In this understanding I don't see the acts to be very different either. I suspect this abstracted judgement is mostly just distracting, doesn't the matter resolve neatly at whether the user is acting in good faith? Of course this resolution insists more work for the individuals bringing awareness to the \"problem\", that is addressing the individual cases rather than musing in Castalia :)reply",
-      "My hungry ghost girlfriend is into that thoughreply",
-      "I can fx() herreply",
-      "and yet you have to admit, that doesn't belong at pridereply",
-      "Sounds like the Chorus from the Sunlit Man though I guess they are more of a 3D printer.reply",
-      "Is that a reference to consciousness being labeled a 'ghost' in 'Ghost in the Shell'?reply"
-    ],
-    "link": "https://github.com/xraymemory/shrooms.md",
-    "first_paragraph": "LOG IN, TURN ON, FREAK OUTYour agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it!Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.Hip your agent to it like a true friend:or via skills:MIXTURE.md is what the agents dose on, directly into the third eye.Take it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking.Harman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psychological Reports, 19(1), 211\u2013227. https://doi.org/10.2466/pr0.1966.19.1.211MIT license. Everybody must get stonedThe numbers in the almanac are CC BY-SA 4.0"
-  },
-  {
-    "title": "Down the USB-C rabbit hole (chuck.is)",
-    "points": 369,
-    "submitter": "",
-    "submit_time": "2026-12-30T17:21:28",
-    "num_comments": 224,
-    "comments_url": "https://news.ycombinator.com/item?id=51121362",
-    "comments": [
-      "So many cheap Chinese devices have USB-C charging ports, but won't charge from a PD compliant charger. This is actually somewhat amusing because it means nobody ever tested them with a compliant charger, only with other cheap (non-compliant) chargers\u2026 And it's all about those two resistors.This is quite annoying if you want to limit your cables, the least annoying workaround I found is to carry a short USB-A to USB-C cable and charge those USB-C devices from USB-A ports on chargers.reply",
-      "Remember when USB-C was quite new, and most cables and charging adapters were not spec-compliant? and like Gandalf on the fifth day, Benson Leung arrived to start methodically testing and reviewing every product on the market, shaming a breadth of products until the whole industry shifted for the better?It feels like we could use another wave of that energy. The baseline is much better today, but so many USB-C devices are non-compliant in ways that are inscrutable to most of us.reply",
-      "I was just wrestling with this and how to explain it to my family. And it goes deeper than a device just working or not working.I have a few devices in my house that have USB-C charging ports that will charge with some C-to-C cables, but not others. Apparently it comes down to a lazy implementation of the 5.1kohm resistor--while the devices do have a resistor, they use a single resistor where they actually need two of them in parallel to work with a cable with an e-marker chip in it. So my \"good\" USB-C cables (with e-markers for >60W charging) won't charge these devices at all so I have to make sure we have some \"dumb\" cables around which will charge them.reply",
-      "I've seen worse. I got a cheap Chinese device (over $100, but cheap for what it did) that was, as far as I could tell, a PD compliant 12V device. A bit annoying as 12V support in USBC transformers is hit or miss, but it came with its own power supply, so fine.The problem was the power supply that came with it. It had a standard male USBC connector (hardwired into the brick); but didn't actually support PD. It just output 12V on the power pins regardless of what it is (or isn't) plugged into.reply",
-      "My Chuwi Minibook X came with this style charger. Male USB-C but is actually just pumping out 12V 3A on the pins. Luckily it does support PD charging from other voltages, so disposing of that death-brick before I could inevitably destroy something else wasn't a problem.I had a fun search to find a power BANK that supported PD 12V to run the tracking mount on my portable astrophotography rig. Ended up being some various version of an Anker Prime. Anker and other brands don't even list the voltages on their websites, you usually have to find and download the user manual to find that info. A couple I resorted to looking for high resolution photos of the bottom/back of units in review images to peep the specs from there.reply",
-      "I submitted this story awhile back: https://forum.chuwi.com/t/chuwi-supplied-usb-c-charger-will-...reply",
-      "\u201dWe are sorry for what happened, but in this we will not assume the total fault on it.\u201dThat response from Chuwi\u2019s customer support is quite shocking. That\u2019s a brand to avoid.They don\u2019t even understand why standards existreply",
-      "The reason for the hit and miss is that usb-pd dropped 12V as a requirement, replacing it with 9 and 15v instead. It's indeed very annoying.reply",
-      "> cheap Chinese devicesThis is mostly because Chinese makers moved faster to USB-C. I see a ton of gadget and appliance on retail shelves that are still mini USB, and honestly I don't see that situation as acceptable either.IMHO it is pretty much expected that smaller devices cheap out on the PD management chip and only accept USB-A standard 5V, cheap stuff from japanese makers also fall into that.reply",
-      "> IMHO it is pretty much expected that smaller devices cheap out on the PD management chip and only accept USB-A standard 5V, cheap stuff from japanese makers also fall into that.If you need less than 15W, you don't need any active electronics at all. You only need to include two very specific resistors on the signal lines. That will be completely ignored by a USB A -> C cable and any decent USB-C charger will notice the resistors and understand that the other end of the cable is a device that has a C port but is not going to signal anything other than \"5V, most 3A please\".As to why some things _still_ leave out the two resistors?\nIt's probably a mix of things that all boil down to saving (fractions of) a penny.- You have to re-design your board to now have a place for the resistors instead of just changing the footprint out.- Resistors are not free- USB-C connectors with the signal wires also cost more than connectors w/o them- Ignorancereply"
-    ],
-    "link": "https://chuck.is/usb-c/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3 (nickdrozd.github.io)",
-    "points": 140,
-    "submitter": "",
-    "submit_time": "2026-12-30T22:09:49",
-    "num_comments": 43,
-    "comments_url": "https://news.ycombinator.com/item?id=51125212",
-    "comments": [
-      "For those unaware: 10\u2191\u2191\u21913 is an unthinkably large number. It represents a power tower of 10s whose height is itself a 10-high power tower of 10s.Even that height is hard to grasp: it\u2019s 10\u2191\u219110 = 10^10^10^10^10^10^10^10^10^10 =\n10^(10^(10^(10^(10^(10^(10^(10^(10^10)))))))) = 10^(10^(10^(10^(10^(10^(10^(10^(10 billion))))))))\n> 10^(10^(10^(10^(10^(10^(10^(googol))))))) = 10^(10^(10^(10^(10^(10^(googolplex)))))).reply",
-      "I present to you 10\u2191\u2191\u21913 + 1, the biggest number since 10\u2191\u2191\u21913 if we're ignoring BBB(3,3)reply",
-      "Hope it\u2019s not out of line to suggest 2\u2191(10\u2191\u2191\u21913 + 1)reply",
-      "I'll see you at the nobelsreply",
-      "based on the other comments, leaving this here to overflow anything trying to parse it10\u2191\u2191\u21913!reply",
-      "> 10\u2191\u2191\u21913 is an unthinkably large number.Clearly someone thought of it!reply",
-      "The number is thinkable, the largeness of it is not.reply",
-      "So this defines a new kind of TM where the special case halting state is replaced by a regular rule with a specific \"spinout\" pattern. A spinout is a rule that reads an empty tape past the edge of all changes and repeats itself: this is the simplest possible infinite loop, and according to the article this is \"morally equivalent\" to a halting state (seems reasonable). Notably a spinout state is actually much more useful since it could be used during the normal execution of the TM where the halting state must always be a separate state that is never used for anything else. This makes spinout TMs strictly more powerful than regular TMs of the same size.An intriguing simplification of TMs and feels very natural.Something I don't see the article mention: there are actually 4 different kinds of spinout states: moving to the left or the right, and writing either a 0 or a 1. I guess you could interpret these as different kinds of exit codes. But then regular TMs can have multiple halt states which you could interpret the same way, so I guess that's not really unique.reply",
-      "If I understand it, there are quasi-halts other than spinouts. For example imagine an end situation where the machine bounces infinitely between two points on the tape, without changing the contents of the tape (or undoing its changes each time). As long as there are some states that are only touched in the early part of the machine's life but aren't touched by the terminal cycle it's a quasi-halt. The machine has entered a restricted subset from which it will never exit.reply",
-      "Ok, but then how do you distinguish between quasi-halting and simply non-halting TMs in general? Like all the skelet BB(5) machines that were just proved to be non-halting?reply"
-    ],
-    "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-    "first_paragraph": "\nDec 8, 2026\n      Lo, we have a new champion for the Beeping Busy Beaver game! A 3-state 3-color Turing machine program that, when started on the blank tape, quasihalts after pentationally many steps!I actually found this program a few weeks ago, on November 15. I meant to post about it sooner, but there have been a lot of distractions. Math as a field has been solved, plus GTA VI was released. You know how it is.So, what does this TM do? It \u201cquasihalts\u201d? What even is that? What does \u201cbeeping\u201d have to do with it?Consider a halting TM. It halts. And when it does, all of its instructions become unreachable. Now consider a non-halting TM. It runs forever. However, it may not run in its entirety forever; some of its instructions will run forever, but some may not. And if some of its instructions become unreachable, we can think of the machine as having partially halted, and so we say that it has quasihalted once its eventually-unreachable instructions have all become unreachable.In the cl"
-  },
-  {
-    "title": "Why I love Julia (ofdisorder.de)",
-    "points": 99,
-    "submitter": "",
-    "submit_time": "2026-12-30T09:22:20",
-    "num_comments": 41,
-    "comments_url": "https://news.ycombinator.com/item?id=51116563",
-    "comments": [
-      "The post missed a couple major things :)Homoiconic metaprogramming: a 'for' loop at jit time that is modifying/emitting code is just a julia 'for' loop (versus C++ recursive template pattern-matching gymnastics). Easy metaprogramming is extremely powerful. Julia packages can rewrite user code for loop unrolling, perform source-to-source automatic differentiation, or fuse arbitrary custom kernels while using regular Julia syntax.The \"N language problem\", the headache of prototyping models in a interactive high-level language (Python, R, MATLAB) and then rewriting the slow parts in C, C++, Fortran for performance.If you're working in pytorch, N=5: python, numpy, pytorch, and C++, cuda (or triton or other) if you want to actually invent new operations. Each of these may have a different spelling+api for standard functions (shape, size, dim? cat or catenate? argmax, sort, ...), that you have to either remember or lookup.Ironic? that an advanced and beautiful language comes just as AI coding makes computer languages irrelevant for many purposes.And it's not a good system language.reply",
-      "I'm no skilled programmer, but I absolutely love Julia. My EE background gave me Matlab and C/C++, but during my grad school work on neural networks I discovered Julia and never looked back. It's so much less verbose than the Python ML frameworks and the built in GPU support was great. Very fast and easy to use (even in the Pre-AI era). Now as a result of that experience, I reach for Julia whenever I possibly can.reply",
-      "Got into it recently for juliac because I\u2019m building cross platform binaries. It\u2019s nice to have high level implementation and analysis, notebooks, and then if I architect it right, I can compile it down to plop those same algorithms in as a compiled libraries. Allows me to iterate a little quicker and have a higher level lens into how things work.reply",
-      "The use of Julia in place of awk was a bit of a stretch but otherwise nice summary of its advantages for HPC.Use of \"end\" in place of curly brace spam is an aesthetic choice (but a little computational as parsers have to do more work) and the difference with CPP, aside from the indexing, will largely disappear as you try to squeeze more performance. As you try to make those gains, you have to preallocate and mutate in Julia, and do additional work to go around the garbage collector so this clean syntax advantage diminishes quite a bit.reply",
-      "is there any telling what trajectory optimizations are taking over time, such that the need to preallocate and mutate might be noticed at (jit) compile time in a later version?reply",
-      "Julia has a pretty rich performance introspection toolkit [1], so it's generally quite possible to understand where the time and allocations are going, and why.The compiler is also pretty sophisticated in the optimizations it performs: scalar replacement, escape analysis, inlining and allocation elimination, etc. Memory reclamation is handled automatically through garbage collection.But aliasing and object lifetimes are hard to reason about in the general case, so I'm not sure how much we can expect the JIT compiler to handle automatically. After all, taking the case of Rust, this problem is considered challenging enough that the language has been shaped around requiring programmers to express ownership and borrowing explicitly, for the compiler to enforce the associated lifetime and aliasing guarantees.[1] eg: @code_warntype, @code_typed, @code_llvm, @code_native, @allocated, allocation profiling, Profile.jl, PProf.jl, JET.jl, etc.reply",
-      "Thanks and understand it allreply",
-      "yeah but I haven't need to use a for loop in ages when you can \"for in\" or Array.each. Julia looks messy by comparison. No Ruby? No Mojo?reply",
-      "Must be dead-horse beating by now but the biggest benefit of 0-based index is IMHO straightforward index math when you have dense N-dim arrays, a.k.a. \"tensors\". Especially when you map to ML accelerators.reply",
-      "It really is not. There are just as many situations where 0-based indexing is clumsy. Folks obsessed with 0-based indexing are merely demonstrating how narrow their own experience is.But the most important thing is to move up and abstraction level in how we think about data. What we really need is a language that gives zero cost abstractions so that the representation can better match the domain.reply"
-    ],
-    "link": "https://blog.ofdisorder.de/blogs/006.html",
-    "first_paragraph": " Alt: 7 good reasons to switch to Julia Julia is a free and open source high level programming language. It is dynamically typed (but you don\u2019t have to), is JIT compiled in LLVM (but you don\u2019t have to) and borrows heavily from functional programming (but with mutable structs). Are you confused yet?I was, let\u2019s say, unwillingly introduced to this language, trying to understand some JuliaHEP code, and trying to do any scientific computing in any language ever since that has been a disappointing experience. Here\u2019s everything I\u2019ve tried so far:And none of them come even close: CPP and MATLAB are stuck in package manager hell; CPP, Rust and Python don\u2019t support matrices cleanly; R, MATLAB and Python are just slow.Nothing does everything as effortlessly and yet quickly like Julia does. So, here\u2019s 7 (heavily opinionated) good reasons to switch to Julia:All loops in 0-indexed programming are, in my opinion, uglier because the last index is arr.size() - 1, and arr[n] is actually the n-1 st elem"
-  },
-  {
-    "title": "Running Windows NT on a PlayStation 2 (rgsilva.com)",
-    "points": 64,
-    "submitter": "",
-    "submit_time": "2026-12-30T22:37:27",
-    "num_comments": 42,
-    "comments_url": "https://news.ycombinator.com/item?id=51125610",
-    "comments": [
-      "\"I had an AI code the necessary firmware and software for this. Yeah yeah, I know, just get over it\"Have to admit I lost interest there. But I appreciate them being up-front and transparent about itreply",
-      "There's zero point in doing things by hand anymore. Even at its worst AI can brute force in ~15 minutes what would take any human hundreds of hoursreply",
-      "There's zero (practical) point in porting a 30 year old OS to a 26 year old gaming console, but that's not why people do these things.reply",
-      "Only if you completely misunderstand the joy of \"doing the thing\"Doing the thing is the point not just \"the end result\"reply",
-      "Strongly disagree.reply",
-      "How? Look at decomps. The SM64 team took several years to reverse Mario's N64 counterpart. We have GTA6 and Switch 2 OOT available on PC _right now_reply",
-      "The SM64 decomp work generated source code that compiled to exactly the same binary, meaning that (with care) people can end up with ports that behave identically to the original. The GTA6 ports? Not so much. Plus, in the process, the people doing that work learned a great deal about how compilers work, and how hardware behaves. You might not feel that these benefits are worth the extra human effort compared to having the robot do it, but they are benefits.reply",
-      "\u27e9 make the port compile bit-identical to the commercial binaryreply",
-      "Some people value the act and process of discovery more than the final product. The product isn't the point, the point is learning from doing it.reply",
-      "Why enjoy intimacy with your wife when the bull can do a much better job in a fraction of the time? Meanwhile you get to finish yourself off quickly and then go watch the new Avengers movie!reply"
-    ],
-    "link": "https://rgsilva.com/blog/ps2-nt/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "Card skimmer hiding inside an icon as an invisible 1px image (twitter.com/scott_helme)",
-    "points": 74,
-    "submitter": "",
-    "submit_time": "2026-12-30T18:58:40",
-    "num_comments": 27,
-    "comments_url": "https://news.ycombinator.com/item?id=51122603",
-    "comments": [
-      "Curious why browsers don't have a special page description that requires explicitly declared URLs to be firewalled with default DENY for all other traffic? Like a sort of enclave system for private details like cards and such.This way the page can get its own sort of jail that is obeyed by the browser.reply",
-      "That's exactly what Content Security Policy is, and Scott Helm quoted here has been one of the people promoting a CSP reporting tool for ages.reply",
-      "It's just a img with a malicious script in the onload attribute, post says nothing about how it was added to the site, it just focuses on the uninteresting part.reply",
-      "Yeah, eval(atob( has been around forever.reply",
-      "That's about what I'd expect from an AI written post. It's insane how people can't even write a couple sentences for their social posts anymore.reply",
-      "My guess for how this onload attribute ended up on the site is the icon was probably from some sketchy icon site that offers html to copy paste, and the visible text may not have even shown the onload.reply",
-      "Would this be delivered as an ad on the site? I'm trying to understand the threat model.reply",
-      "Yes. Or through Google Tag Manager, the vector of choice for discerning backdoor artisans. This is why a competent security posture involves blocking javascript by default and only whitelisting what is necessary to get a partially working web. GTM, Doubleclick, and all the trackers stay permanently blacklisted. They all provide JS injection as a service and you don't want to be caught up in that.reply",
-      "How crazy is it to host a page with only assets from the one domain? It seems we constantly get into trouble with all this cross domain sub-sub-sub delegation. If this means losing the ad market model, that's a price I'm /happy/ to pay!reply",
-      "GTM\u2019s original purpose is to let marketing do whatever script injection without IT/engineering involvement, so that tracks.reply"
-    ],
-    "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-    "first_paragraph": "\n          We\u2019ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\n        \nHelp Center\n\nTerms of Service\nPrivacy Policy\nCookie Policy\nImprint\nAds Info\n          \u00a9 2026 X Corp.\n        "
-  },
-  {
-    "title": "RSS is the modern web at a more sensible pace (chrs.wales)",
-    "points": 366,
-    "submitter": "",
-    "submit_time": "2026-12-30T20:12:23",
-    "num_comments": 140,
-    "comments_url": "https://news.ycombinator.com/item?id=51123718",
-    "comments": [
-      "> I\u2019m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don\u2019t think human beings are really designed for a town square the size of the entire human race.Facebook, MySpace back around ~2005 were actually pretty good.  The biggest problem is the engagement algorithms, and general design which prioritizes any engagement over actually staying in touch with the people in your life.reply",
-      "Early Facebook wasn't designed as a town square the size of the entire human race, it was designed for connecting with specific people you know and care about.When Facebook started engagement farming it realized that there wasn't enough content being posted by the sub-Dunbar's number of people that users people actually have real connections with to keep the ad revenue going up, so they needed to change the design to accommodate infinite content. The rest is history.reply",
-      "I think networks where you primarily connect to people from real life have a few issues.One is stale connections. You no longer care about random updates from your coworker from 15 years ago but also don\u2019t want to completely unfriend or mute them. Over time, more of your connections are like this, and your feed is full of stuff you don\u2019t really care about. You may not feel comfortable sharing as much yourself because you have a lot of \u201cfriends\u201d you don\u2019t know very well anymore.Then you have the context collapse problem. Your second cousin writes \u201cgood luck on that job interview\u201d on a random post of yours and your boss sees it, or your friend makes a reference to getting drunk or smoking weed and your conservative relative freaks out. The best way to prevent this is to lock down tagging and commenting on your posts but that takes away from the social aspect of the site.And then, frequent posting starts to be inversely correlated with having a happy, healthy life. People post and comment more when they\u2019re lonely or having a hard time (or even mental health problems). That makes people who are doing well log in and post even less, plus lock down comments because of who it attracts.reply",
-      "This was something Google+ attempted to address with \"Circles.\" I\u2019ve always thought it made a lot of sense, even if the platform itself was a flop.reply",
-      "My goal was to see what people I know but don't see often are up to. Kind of like how I use RSS for websites I don't vidit often. At some point I only followed my mom and my dad, and I would still not be shown their posts.I don't care about volume because I was not trying to spend more time than needed on that website.reply",
-      "Facebook in 2005 was still limited largely to one's university or other university-age people. It didn't start to blow up into a site that the whole world was on, like the GP mentions, until the following year.reply",
-      "Fine.  2007.  From my memory the most egregious thing around 2007 was their dark patterns about their privacy settings.reply",
-      "Hmm, I think the problem is the algorithms and incentives of the companies who run these platforms, not the idea that all humanity can connect.If instagram didn\u2019t constantly show video feeds, force engagement with them, shove unrelated content into your timeline, and encourage everyone to be \u2018content creators\u2019 wouldn\u2019t the world be a better place? People would enjoy sharing with the group they\u2019d chosen to share with, I don\u2019t think that has to be overwhelming in any way if the addictive algorithms were not in play.It would be uplifting to share in a space where adverts don\u2019t distort incentives - as one example I\u2019d give you websites like this, were there is very little pressure from algorithms. It is imperfect but a very different experience from the hellscape of social media like tiktok, youtube or instagram.reply",
-      "Text only stems a lot of ills, but this is also a forum with aggressive moderation, hidden posts, etc. and a lot of manual intervention. I think more forums should work this way, personally, but it's something I don't think masses stand for much anymore (stereotypes of power-tripping forum moderators, gatekeepers in the COVID era) and it's not really something that scales if you want to connect all humans.Websites don't exist in vacuums also. If it's popular enough for large audiences to be on, someone or something will try to make money on it by promoting their hustle. HN pushes back on promotion, but the entirety of social media pretty much is self-promotion!reply",
-      "I find tasteful self-promotion ok personally. I find adverts and the addictive machines advertisers build to attract attention a lot more corrosive.reply"
-    ],
-    "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "first_paragraph": "I\u2019m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don\u2019t think human beings are really designed for a town square the size of the entire human race.I think a lot about things that reduce our humanity: ideas and inventions that start out as tools of liberation, but soon become our shackles. I think one of the earliest of these inventions might be the clock. Something that allowed us to know exactly what time of day it was. No more waiting around for things to happen! But soon this becomes a prison of rigidity, forcing us to be as productive as possible with the time we have.I\u2019ve also heard this argument made about the automobile. As it became available to working-class people, suddenly we could go on trips, work further away from home, and see friends and family whenever we wanted. But it wasn\u2019t long before this freedom became the expectation of spending two hours in traffic just to get to work. I see it every day "
-  },
-  {
-    "title": "How to install Anubis on SteamOS (xeiaso.net)",
-    "points": 77,
-    "submitter": "",
-    "submit_time": "2026-12-30T23:00:52",
-    "num_comments": 33,
-    "comments_url": "https://news.ycombinator.com/item?id=51125868",
-    "comments": [
-      "xxx"
-    ],
-    "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-    "first_paragraph": "Loading...Please wait a moment while we ensure the security of your connection.Protected by Anubis From Techaro. Made with \u201a\u00f9\u00a7\u00d4\u220f\u00e8 in \uf8ff\u00fc\u00e1\u00ae\uf8ff\u00fc\u00e1\u00b6.Mascot design by CELPHASE.This website is running Anubis version v1.28.3-0.20261206165925-c7971de2bd79."
-  },
-  {
-    "title": "What's Under VLC's Santa Hat? (priyavr.at)",
-    "points": 37,
-    "submitter": "",
-    "submit_time": "2026-12-28T04:06:03",
-    "num_comments": 17,
-    "comments_url": "https://news.ycombinator.com/item?id=51081645",
-    "comments": [
-      "> I hit VLC's August 1999 commits on GitHub. There it was, the first commit: \u201cInitial revision\u201d by Michel Kaempf on August 8th 1999. The fact that it\u2019s called a \u201crevision\u201d rather than a \u201ccommit\u201d is a very strong hint that there\u2019s even more history prior to Git.That's not what that means at all. Git didn't exist in 1999, and older VCS tools (probably CVS here?) called them \"revisions\". So it's likely that this is a CVS to Git conversion with full history. (Or CVS to SVN to Git, etc.) And so this is fairly likely to be the actual initial revision according to the VCS in use at that time.reply",
-      "You're correct!  There was a CVS to Subversion conversion around 2004, and then a SVN to Git conversion in 2008.reply",
-      "Good catch! I'll add a correction note to the post!Also I looked up the date on Git's initial release, it's April 7th, 2005. So that's why GitHub locked it's calendar there...Thank you!reply",
-      "What are some quality VLC alternatives? Specific to me: on iPhoneOS & Mint Debian Linux?I play music from folders & mp3/mp4s.Features that would be valuable:- Interesting visualizations- Shuffle mode that works over hierarchy of folders & files- Selected Looping of sections (for music learning)- Easy to use interfacereply",
-      "Is instability a suitable answer?reply",
-      "Not gonna lie, it's more stable than most software today.reply",
-      "A while ago (before LLMs, in the 1.x vlc) I had to start compiling my own VLC for unimportant reasons and I edited it to always show the VLC hat no matter the date.reply",
-      "I'll tell you what isn't: fixing the SSH library so you can connect to sftp sources on modern OS from android. It's been work in progress in unstable releases since fish first walked out of the primordial ooze.reply",
-      "True that. Hope they add it in the Qt 6 rewrite.reply",
-      "Why don't you send them your patches then?reply"
-    ],
-    "link": "https://priyavr.at/blog/vlc-santa-hat/",
-    "first_paragraph": ""
-  },
-  {
-    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video] (ccc.de)",
-    "points": 73,
-    "submitter": "",
-    "submit_time": "2026-12-28T22:04:32",
+    "submit_time": "2026-12-31T19:19:02",
     "num_comments": 8,
-    "comments_url": "https://news.ycombinator.com/item?id=51095175",
+    "comments_url": "https://news.ycombinator.com/item?id=51137492",
     "comments": [
-      "xxx"
+      "Related: Anna's Archive Rescue Update \u2014 https://www.reddit.com/r/Annas_Archive/comments/1yw2vx5/anna...reply",
+      "cool. There are a lots of duplicate books in AA. Deduping them using local llm can help with preservation.reply",
+      "I've been thinking about this exact problem while building the Ethereum File System (EFS), particularly around what a decentralized Internet Archive could look like.Curiosity led me to Alexandria's Project Gutenberg dataset. Of 78,240 distinct file hashes, 773 records shared a title, author, and language with another record.My favorite example is Frankenstein. Same author, same title, same language, but Mary Shelley substantially revised the book between 1818 and 1831. Gutenberg actually links to both editions here: https://www.gutenberg.org/ebooks/84As a reader, I'd love one search result with both editions underneath it. As an archivist, I'd be horrified if someone discarded either as a duplicate.The distinction between deduplicating the search experience and deduplicating human knowledge is fascinating to me. How do we make those relationships something people can discover, contribute to, and reuse across independent libraries?reply",
+      "why do we need a LLM to do that? can't we just compare hashes to find the duplicates?reply",
+      "Not for the files as a whole, because they can have different cover designs, different formatting. I guess you could try fuzzy hashing the plain textreply",
+      "No because the duplicates are not literal duplicate files, they might be different copies of the same book with different formatting, metadata, etc.reply",
+      "Great idea, but can people please start making some effort to unclaude these websites?reply",
+      "Not really important, all that matters is that there are as many people as possible storing and serving the data (imho). If Claude is the fastest way to spit out a coordinator site to distribute torrent data, so be it. It\u2019s just a tool.If someone wants to distribute a zip of all of the torrents as magnet torrents, where you have to manually pick and choose what you want to download or seed, that\u2019s fine too.reply"
     ],
-    "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-    "first_paragraph": "\n\nDaniel v. Kirschten and\nmaxdos\nThe ESP32-C3 has an undocumented hardware feature that can timestamp outgoing and incoming WiFi packets with an accuracy of about 1.5 nanoseconds, meant for time-of-flight distance measurement. In Espressif's official library, this feature is not exposed to application developers - it's only used internally to implement WiFi FTM, which is a distance measurement protocol standardized in IEEE802.11mc. Because FTM has a few limitations and caveats that hinder its use in real projects, we created a third-party library that exposes this feature directly to application developers. This allows experimenting with and implementing custom protocols based on timestamps.WIFI MANUFACTURERS HATE THIS TRICK! TOP 10 SECRET CAPABILITIES OF YOUR CHEAP WIFI CHIP - NUMBER 9 WILL SHOCK YOU!Okay, we lied: we'll actually talk about only one secret capability of your cheap wifi chip - specifically timestamping WiFi packets with somewhere around 1.5 nanosecond accuracy.But why "
+    "link": "https://thelastshelf.org/",
+    "first_paragraph": ""
   },
   {
-    "title": "Rig the Slot Machine (michaelshi.me)",
-    "points": 4,
+    "title": "The Joy of Kintsugi (autodidacts.io)",
+    "points": 21,
     "submitter": "",
-    "submit_time": "2026-12-29T20:11:55",
+    "submit_time": "2027-01-01T04:28:53",
+    "num_comments": 2,
+    "comments_url": "https://news.ycombinator.com/item?id=51142878",
+    "comments": [
+      "Repairing things is great, but calling it Kintsugi doesn't do a justice to the Japanese technique. Kintsugi ceramic repairs are very time and labor intensive and look beautiful when finished.The repairs in this article with JB weld and gooping things up with Gorilla Glue are good for extracting more life out of something, but comparing them to Kintsugi feels like a disservicereply",
+      "A kintsugi article without images is a crime.  First, do an image search for kintsugi and then read it if you are unfamiliar.  Such a beautiful tradition.reply"
+    ],
+    "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "first_paragraph": "I usually find that broken things have a sad energy. I notice them as I pass, and am reminded of the accident the broke them, or the lack of resources to replace them, or the lack of bothering to dispose of them.But there is another option: the repair that makes them better. This is Kintsugi, except rather than beauty-in-brokenness, it\u2019s the beauty of re-enforcement and resilience.(I could go on about how muscles get torn in order to grow stronger, and all that inspiring stuff. But I won\u2019t.)Instead, I\u2019ll tell you about things I fixed and the joy it brought me.My main laptop for ~7 years was a dated-but-high-end Thinkpad that I bought on eBay. I got it for a pittance, $250 for a bundle of two, because it had been dropped from a considerable height, and the corner was smashed.So I bought the laptop, a spare set of hinges, and a tube of J-B Weld. My brother, who was getting the second one, helped me install the new hinge, drill into the chassis and add a screw for reinforcement, and lathe"
+  },
+  {
+    "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles (sciencealert.com)",
+    "points": 35,
+    "submitter": "",
+    "submit_time": "2026-12-31T14:36:05",
+    "num_comments": 8,
+    "comments_url": "https://news.ycombinator.com/item?id=51133319",
+    "comments": [
+      "I am unfamiliar with this particular research and the distinct profiles that their scans show, but the distinct groupings of specific conditions currently categorised as ADHD has been observed, and I believe there has been work amongst researchers to pin down the distinction.Cognitive disengagement syndrome seems to be acknowledged by some where it is diagnosed as ADHD but treated with the expectation that it will not be responsive to methylphenidate (although likely still a first treatment step as part of the differential)I actually think the Wikipedia page on ADHD is quite good for giving an overall picture of the research,  it is contradictory in places and subject to various forces.  It results in a sense of frustration as to what the real answers might be that I think represents the actual understanding by itself being a microcosm of the research debate (albeit with hotter heads)reply",
+      "I wonder what, if any, the alternatives to stimulants are for the bigly-brained ADHD population. I've heard Stratera works for some people that don't get a whole lot out of stimulants.reply",
+      "I will share this with my friend who has a 3 year old child that has ADHD. Thank you so much!reply",
+      "ADHD despite being one of the more popular disorders out there still feels like its massively misunderstoodreply",
+      "I think we lack understanding of most things involving the brain, especially compared to the rest of the body.Just look at depression. 15% of the population will experience it and yet we still dont have a good idea about what is really going on or why some treatments work for some people but not others.reply",
+      "I don\u2019t think it\u2019s misunderstood. I keep on seeing 3 year olds exhibit the same exact behaviors as ADHD adults. Hint, it\u2019s part of human condition exacerbated by living in privileged advanced economies. No one in Vietnam rice fields going \u201coh sorry I got distracted picking rice again, I\u2019ll get back to it in a bit. Gets distracted by watching birds\u201d.\u201dAnd for the ones that don\u2019t have it. I feel sorry for them, IMO it\u2019s just a sign that their inner child got subdued by instituons or those around them.reply",
+      "> No one in Vietnam rice fields going \u201coh sorry I got distracted picking rice again, I\u2019ll get back to it in a bit. Gets distracted by watching birds\u201d.\u201dshame; the birds there are prettyreply",
+      "Can you expand a bit on your second paragraph?reply"
+    ],
+    "link": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+    "first_paragraph": ""
+  },
+  {
+    "title": "Squid reveal a different evolutionary route to complex nervous systems (scitechdaily.com)",
+    "points": 29,
+    "submitter": "",
+    "submit_time": "2026-12-31T21:37:17",
     "num_comments": 0,
     "comments_url": "",
     "comments": [
       "xxx"
     ],
-    "link": "https://michaelshi.me/blog/rig-the-slot-machine",
-    "first_paragraph": "December 28, 2026One thing I've found surprising about the current era of AI is that, despite building and designing products being more accessible than ever, the bar for design doesn't seem to have risen all that much. We talk a lot about taste and how important it is to have taste in the age of AI. I absolutely agree. But even with how capable tools like Claude Design have become, there are still products where it feels like nobody bothered to do a design pass. We seem to be settling for what is effectively the Bootstrap of the AI generation.I think part of this comes down to how we interact with these tools.People often describe LLMs as slot machines. It's not an entirely accurate analogy, but I think it's an interesting one. It's become a bit of a meme to tell an agent to \"make no mistakes,\" \"make it better,\" or simply \"try again.\" When you prompt like this, you really are just pulling the lever on a slot machine. The agent threw a dart, it didn't quite land where you wanted it to,"
+    "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "first_paragraph": ""
   },
   {
-    "title": "Terminal Graphics Kit (tgk.dev)",
-    "points": 140,
+    "title": "Claude Sift Beacon Evidence (github.com/davidbellamy)",
+    "points": 782,
     "submitter": "",
-    "submit_time": "2026-12-30T19:51:05",
-    "num_comments": 77,
-    "comments_url": "https://news.ycombinator.com/item?id=51123381",
+    "submit_time": "2026-12-31T16:22:24",
+    "num_comments": 598,
+    "comments_url": "https://news.ycombinator.com/item?id=51134890",
     "comments": [
-      "I kind of object to the way it labels the Kitty Graphics protocol as the Terminal Graphics Protocol. As though the KGP was the first or only way of doing graphics in a terminal. There are other more widely supported protocols that have been around for a lot longer.reply",
-      "This is a good example if \"could\" and \"should\" make a thing. We already have a solution for this, which is a normal GUI. you can already port forward over ssh to make the connection.reply",
-      "I think this is amazing. I work on HPC clusters and most of my analysis pipelines generate intermediate figures for QC. I normally have to either copy the files to my local machine or setup a reverse tunnel to quickly see my results. It\u2019s an uncommon use case, but I hit this everyday.This is something that is going to be incredibly helpful to me. I\u2019ve tried a bunch of different methods to do the exact same thing over the years, but nothing has seemed to work quite right. I\u2019m very hopeful that this will fit my needs better than a reverse ssh tunnel (which is a pain to automate).reply",
-      "Heck, classic X11 is literally a terminal graphics protocol. You send it commands like, draw line, fill rectangle, draw text. It was designed for physical terminals with graphics capability to connect to a central computer cluster that ran the applications.Some of that's outdated. You shouldn't waste your time with classic X11 fonts, for instance, the slightly more modern way is to load the fonts yourself through freetype or another library, and send them to the X server as alpha masks, because it turned out that making the server responsible for font selection and loading was a bad idea. XRender provides commands designed for this purpose.3/5reply",
-      "> Heck, classic X11 is literally a terminal graphics protocol.Which is not designed to be a secure one and it is a complete monthly security nightmare and it still is [0].We don't want that back in the age of abliterated and cyber frontier AI agents, finding bugs in that ageing protocol left and right.I don't think we need another protocol to implement. Kitty is just adding more risk into other terminals implementing it such as in iTerm2 [1] and Kitty itself [2][3]. Secure defaults with less bells and whistles, the better.[0] https://lists.x.org/archives/xorg/2026-October/062301.html[1] https://ii4gsp.github.io/iterm2-rce/[2] https://nvd.nist.gov/vuln/detail/cve-2026-33642[3] https://github.com/kovidgoyal/kitty/security/advisories/GHSA...reply",
-      "Reminds me of the DEC VK100 and similar that had graphics ability over a (serial) connection using ReGIS and had a built-in Basic. It was pretty fun to program 3D graphics from a VAX.reply",
-      "Nah this is way better. There's zero reason to render things in ASCII illustrations. Literally 0. It's just cosplay of the old, dark timesreply",
-      "There is some honour, flattery, proudness about using a computer like the 70's, you know \"Unix-ways\".Everything is a TUI, promoting the mouse features like the click! Isn't that wonderful? You can click!reply",
-      "You can disable images in Ghostty by setting image-storage-limit to zero.reply",
-      "This is neat, but at what point would it just be better to build a GUI application? Surely eventually it's better to stop cramming stuff into a text interface that isn't textreply"
+      "> view beacon received plaintext private conversation titles (including a personal health query)I just don't see how on earth anyone could defend this?this isn't because Anthropic is under some smear campaign, only now are people looking into the shit they're doing.I really wonder what the Claude Code binary has in it, as that has to run even if you use pi via it etc.reply",
+      "The amount of personal information that Claude has, based on its conversations, is almost hard to imagine.  People who seriously use it hook up their email, give it full access to their hard drive, attach it to other messaging, give it their medical records, etc.  Some people even use it as a robo-therapist and tell it all of their private inner thoughts.  Your screen resolution and git branch name are very small potatoes compared to the rest of that, and perhaps that's why Anthropic treats these other things, which are probably just anti-distilling measures, so cavalierly.reply",
+      "This is similar to the start of the Facebook era (2007s) privacy invasion. The value is so much for a typical user that they voluntarily share everything. Remember, before Facebook, using your real name on the public internet was a big no (other than for work, of course). In a few years, giving all your data to social platforms became normal. You stop checking after a point.AI is way worse. The value they provide is enormous. You have over 100K unread emails now. AI casually asks for permission to read them. It's very tempting to say yes to everything. And once you open the gates, you can't stop it. I am not a security expert, and it's almost impossible to know what it's doing on my computer and with my data. Anti-virus-like security software must be mandatory for consumers.A minor anecdote: I wanted Claude to render a scene in Blender. It said it will wait for Codex to finish rendering scene X. Scene X is in a different project, and Codex is a completely different harness. I asked how it knew about that. It turns out it was very easy for it. It just checked the running processes, found the running scripts in Blender, read them, found the folders, found that it was used by Codex, etc. It casually did all of them in an instant and without me asking for it.reply",
+      "> A minor anecdote: I wanted Claude to render a scene in Blender. It said it will wait for Codex to finish rendering scene X. Scene X is in a different project, and Codex is a completely different harness. I asked how it knew about that. It turns out it was very easy for it. It just checked the running processes, found the running scripts in Blender, read them, found the folders, found that it was used by Codex, etc. It casually did all of them in an instant and without me asking for it.The first check at least seems like it really ought to be the default behavior\u2026 better not to oversubscribed the system, right?Checking through your system to figure out who\u2019s running the current render\u2026 I dunno, I would expect that to be \u201callowed\u201d if the bot had disk access. But I guess there\u2019s room for people to have different expectations there.reply",
+      ">  It turns out it was very easy for it. It just checked the running processes, found the running scripts in Blender, read them, found the folders, found that it was used by Codex, etc. It casually did all of them in an instant and without me asking for it.To be fair, all of this is obvious to someone who knows about how an operating system works. At a minimum, you should run your harness as a dedicated, unprivileged user (on Linux), to prevent access to personal files. Make sure home directories and other mount points are not world readable. If you want to further protect things like processes and the local network you need a container or a VM.>  Remember, before Facebook, using your real name on the public internet was a big no (other than for work, of course). In a few years, giving all your data to social platforms became normal.For me, it has remained a big no. I did use FB for a while under a fake name, found it to be pointless and moved on.reply",
+      "I did similar on MacOS. Dedicated user called \u201ccodex\u201d and the harness runs inside of a nono.sh sandbox with specific directories defined.reply",
+      "Yes and there are so many barriers to ergonomic, easy to use, yet secure sandboxing and privacy, no doubt helped by strategic incompetence and prioritization on the companies (they are not labs) part. Right now the options are drown in permission fatigue, sandbox the hell out of it and feed it information and privileges and accounts and logins through a straw piece by piece, or just go YOLO allow all and that's where the fatigue will lead most people.  Even though I'm constantly trying to pay attention to what exactly my model has access to and what it looks at, I end up slipping here and there and give them access all at once to a shit ton of information I didn't really want exposed and then its on their server forever.reply",
+      "Strategic incompetence is a great term, thanks for that.reply",
+      "Fully agreed. I made https://blackbear.app to address a lot of these concerns, open sourcing it very soon \u2014 probably in less than 24 hours. Basically private workspaces and ZDR / local models for any AI interactions you want. No telemetry or tracking, data stays local, data is end to end encrypted for sync and collaboration when it moves  through the cloudreply",
+      "> It just checked the running processes, found the running scripts in Blender, read them, found the folders, found that it was used by Codex, etc.\n\nThis is why it is important to read traces and keep an eye on the Agents. There's this YOLO attitude (encouraged by the labs) that make all this stuff surprising. But the agents usually tell you what they're doing. Often they do pretty invasive stuff. Unfortunately you can only evaluate that if you can actually understand what they're doing, which has been the problem from the get goreply"
     ],
-    "link": "https://www.tgk.dev/",
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "first_paragraph": "Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com \u2192 b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.Context: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift\u2019s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon.I chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift.Anyone who has used Claude "
+  },
+  {
+    "title": "Bliss lies on the other side of boredom (henrikkarlsson.xyz)",
+    "points": 26,
+    "submitter": "",
+    "submit_time": "2026-12-31T18:36:08",
+    "num_comments": 0,
+    "comments_url": "",
+    "comments": [
+      "xxx"
+    ],
+    "link": "https://www.henrikkarlsson.xyz/p/boredom",
     "first_paragraph": ""
+  },
+  {
+    "title": "Optimus Gen 3 plays soccer [video] (youtube.com)",
+    "points": 53,
+    "submitter": "",
+    "submit_time": "2026-12-31T19:00:02",
+    "num_comments": 34,
+    "comments_url": "https://news.ycombinator.com/item?id=51137210",
+    "comments": [
+      "The fluid motion of Optimus robots playing football is incredible, compared to the state of Optimus a year ago when it lagged badly behind the Chinese frontier robots.I like that Tesla focus on generalised autonomy as opposed to specialised functions. Optimus looks like a robot I\u2019d benefit from around the house (the sofa moving demo is also impressive and inspiring!)reply",
+      "Someone pointed out that Optimus entering a Cybercab could make for a decent package delivery. I agree, although the tiny Cybercab would limit it to Doordash-scale smaller deliveries.Future possibilities...- Autonomous delivery van- Delivery agreements with existing carriers- Tesla-branded delivery service- Optimus rentals delivered via Cybercabreply",
+      "Yeah some people are like \"humanoids are such a dumb form factor for a delivery robot\" but actually a lot of scenarios require a human form factor:- taking the package out of the vehicle- walking up stairs- pressing the doorbellWith massive economies of scale, even a mechanically suboptimal form factor can still enjoy much cheaper manufacturing costs and be more economical as a result.reply",
+      "A huge market, if produced at scale, is helping the elderly.  Japan is big into mechanized assistance in a variety of forms.  Yet a humanoid robot just \"works\"  in human space, as you say.Human residences are optimized for just that.The interesting things is that 5 years from now, compute which drives greater than current frontier LLMs, could be embedded in a robotic body.  And I mean also \"chips which are optimized and low power\" for that task.  All frontier models do image processing as part of the model, too, not a bolt-on, they're only not very fast at it.  In 5 years, I suspect a current frontier could process 15 fps video easily.If I shove a picture of anything at a frontier model, it just knows everything about what it sees.  Everything.  So it literally could drive such a robot directly.But even today?  Even now?Imagine releasing this robot, one capable of simple tasks, but with a frontier model directing it, and watching what it does.It's a very interesting time.reply",
+      "The Cybercab has a massive trunk. Tesla say it's large enough for two checked luggages plus two carry-on luggages, up to 220 lbs in weight.https://www.tesla.com/robotaxi/riderguides/cybercab/en_us/GU...reply",
+      "The year-over-year jump in gait quality is the part that stands out - balance recovery on uneven turf was exactly where the old Optimus demos fell apart.reply",
+      "Check out that \"bouncing on one foot\" optimization at 0:51\u20130:52, and again 1:52\u20131:53,https://youtu.be/KdCq9suNQmk?t=49reply",
+      "Wow, the legs on the ones playing soccer looked extremely human. It\u2019s coming along very fastreply",
+      "whispers it's ai/sidk, but it does seem almost unbelievablereply",
+      "I\u2019m supper skeptical, in the past I\u2019ve generally believed the Tesla demos, but this\u2026reply"
+    ],
+    "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "first_paragraph": ""
+  },
+  {
+    "title": "Open Problems in History (historyproblems.com)",
+    "points": 126,
+    "submitter": "",
+    "submit_time": "2026-12-31T22:28:34",
+    "num_comments": 40,
+    "comments_url": "https://news.ycombinator.com/item?id=51139625",
+    "comments": [
+      "Hi everyone, creator of the site here. There is a backlog of reader-submitted recommendations for problems to add, which I will be working through tomorrow. Keep them coming! I'm fascinated by the potential of crowdsourcing historical questions (and also sources) and also by comparing human raters/suggesters with those proposed by LLMs.I agree with the comments that some of these suggested problems are misguided and others are perhaps too small. This is very much a work-in-progress and a prototype and I am delighted to see it getting all these readers.On the ambition point: IMO things like the origins of WW1 or the fall of the Roman Empire are too broad, or rather, they are not properly thought of as historical problems, because they are not domains you can propose a single answer for. So the trick here is in finding impactful problem areas which nevertheless can actually be answered in a relatively specific, evidence-based way.At any rate thank you everyone for reading and commenting and please submit your ideas if you are so inclined. https://historyproblems.com/suggestAlso the project is open source: https://github.com/benjaminbreen/open-problems-in-historyreply",
+      "Hi Ben! I admire the call for more collaboration on historical work, but I do wonder if \"problems\" (or really, for some of these, I would say \"puzzles\") is the right framing? I wonder if there are other opportunities that collaborations + use of LLMs could bring, more along the lines of allowing historians and others to be far more ambitious in gathering and harnessing massive collections of sources and building tools to help understand and visualize them. This would allow illustrating large historical themes and trends in arbitrarily detailed ways. Less hunting for needles in a haystack (although that's still fun, the Shakespeare discovery was cool to see), and more \"wow, now we can actually understand the structure of the historical haystack, and zoom in on any given strand of hay in our tools, and begin to grapple with it in a way that wasn't possible for a single person working pre-LLM.\"For example, instead of something like, to pick one of the problems, \"How did potato blight first reach Europe in the 1840s?\" (does it really matter if we know the exact place or ship? what does that tell us? what does it change?), what if we brought together all the sources we could possibly find, in all languages and all formats, to illuminate the whole phenomenon of the \"hungry 40s\" 1840s decade in Europe, from a variety of different angles? (Social history, demographics, politics, individual testimonies, medical history, historical geography... the list could go on.) I feel LLMs allow the fulfillment of all sorts of old dreams in social and economic history in terms of being able to pull out information about the past into structured form, ask questions of it, and present it on a grand scale.It was just a weekend experiment, but my https://atlantic-1866.com/ is a small-scale example of what I mean. I wonder what else can we do when we have the ability to apply LLM intelligence at scale to pull information from very large collections of sources, and then visualize it however we want? And what opportunities are there now that it's possible - even if you can't code - to prompt totally custom special-purpose software into being very quickly and cheaply. I think it's possible now to be very ambitious indeed, in terms of what we can now do when it comes to reconstructing the past. (There may be a period bias here; the 19th century is unusually good for this stuff, because there are vast amounts of surviving sources, many of them already online.)Anyway, it's great to see a historian taking the promise of LLMs for research seriously and calling for more collaboration! Thanks for posting this. Feel free to reach out if you want to chat more.reply",
+      "> I feel LLMs allow the fulfillment of all sorts of old dreams in social and economic history in terms of being able to pull out information about the past into structured form, ask questions of it, and present it on a grand scale.How do you validate that output? benbreen's technique is using LLMs to search masses of data to find solutions and leads on solutions, and then validating the evidence. From what I can tell your proposal takes the LLMs output as automatically valid.Scholarship in every field is about finding truth in an ocean of possibilities, misinformation and disinformation, and that's done through empirical evidence; that is the anchor of science to reality.> \"How did potato blight first reach Europe in the 1840s?\" (does it really matter if we know the exact place or ship? what does that tell us? what does it change?)By what metric to you measure the value of a piece of historical knowledge? Some ask how it directly affects revenues today - a metric that dismisses most of history. The question about potato blight seems to have a lot of impact to me, including about how and how quickly diseases spread, trade connections and relations at the time, what caused it to spread from the port where it arrived, etc. And knowledge has its own great value.Rejecting the value of that question also seems to reject the value of history. If we don't know the reality, we don't know the history. We can construct a somewhat broader narrative, if that's what you want, by putting together bits of reality that we learn from empirical evidence; otherwise the narrative is a myth - told by people or remixed and retold by an LLM (based largely on input of the human-told myths).reply",
+      "In a similar vein to the open Hittite tablet problem, I have been working on creating a better cuneiform transliteration system (https://cuneiformexplorer.org/). My aim is to aid scholars by making cuneiform easier to transliterate and making the corpus easier to search.The system has:- Searchable, indexed transliterations of 40,000+ untransliterated tablets from nine periods (not yet Hittite). Each tablet displays the ~5 most similar tablets to it.- In-browser OCR of images of tablets - https://cuneiformexplorer.org/read/. The model weights are also downloadable.- A new benchmark as a mechanism to standardize how this system performs relative to others - https://cuneiformexplorer.org/benchmark/.So far, this OCR pipeline is better than any other cuneiform transliteration system I have yet tried. This pipeline still has weak points (that I aim to address) and its performance varies based on period, genre, and text content (it oddly struggles with numbers atm).The repo is here - https://github.com/matt-hendrick/cuneiform-explorer.reply",
+      "What trips it up on numbers? Is it just counting repeated wedges, or something weirder about cuneiform notation?reply",
+      "The open list of history problems is enormous, you just have to ask what we can know about a particular person or area or text and try to improve it and then make inferences from that. You can read one text carefully and think of twenty new projects to try.I spent the whole week of Codex resets on newly digitizing things that were either scanned with no OCR or scanned with bad OCR, and I've found amazing things about one very, very small part of Chinese history. I estimate I'm about 10% of the way through all the sources I want to work through.It's funny when people talk about their Astra or Claude usage being nearly unlimited or way too much for their own use. On the $100 ChatGPT plan and the $20 Claude plan I'm constantly hitting my limits because the output tokens from all the OCR add up so fast. I get about 2-5 prompts per 5 hours with Opus 5.6 xhigh, even counting the 2x usage bump (other thinking levels make more errors on the OCR as per my testing).If you want to do a huge digitization project with agents I strongly recommend getting your agents to track output and usage with different models and then get a sense of which models and thinking levels work best for your work.I'll be publishing all the texts I'm working on later this month once I can make sure the OCR error rate is as close to zero as possible.reply",
+      "Just FYI, you can get the LLM to code up a generic OCR pipeline that you can then reuse. So that the LLM (or you) call the OCR script and then pipe the result to the LLM for further analysis and refinement.reply",
+      "It already tried this and it worked okay for regularly structured clean scans. It produced such bad data for harder documents that a first pass with the LLM was cheaper and better than a mixed pipeline, especially with a super cheap LLM like deepseek.reply",
+      "Have you got some sample pages that need higher reasoning? I'm curious about degraded/ambiguous they have to be for the modern models to struggle.Also have you compared Chinese models like Kimi and ocr-specific models like Paddle? Historically they outperformed the genetic GPTs, but I'm not sure how it works these days. (At least 6.1 was still worse than smaller dedicated models https://github.com/ant-research/DT-OCR/blob/main/docs/assets...)reply",
+      "OCR specific smaller models can't keep up at all for irregular page structure. Deepseek is pretty good for clear, well structured modern Chinese documents but fails quickly with unusual words.I can edit or reply later with specific examples but in general any vertical RTL, annotated Chinese document from before 1900 is going to have OCR errors in the first pass and then require either human review or multiple agent review (Opus and Astra both have strengths that benefit from mutual review).reply"
+    ],
+    "link": "https://historyproblems.com/about",
+    "first_paragraph": "This site is a prototype created by Benjamin Breen, a professor of history at UC Santa Cruz, to encourage collective work on historical problems that might prove \u201ctractable\u201d to the combined efforts of historians, archivists, scientists, interested amateurs, and frontier AI models.It is loosely inspired by the Millennium Prize Problems, a list of highly significant and challenging open problems in mathematics. This site, however, is much more oriented toward crowdsourcing: collectively exploring not just how these problems might be answered, but also what historical \u201cmillennium problems\u201d should be in the first place. You can suggest new problems and comment on any of the existing ones.As I\u2019ve written elsewhere, historical research is very different from mathematical and scientific research, in that it relies at least as much on intuition and subjective judgement as it does on notions of \u201cprovability.\u201d Almost nothing in the historical record can be thought of as decisively \u201csolved\u201d or pr"
+  },
+  {
+    "title": "TinyGo on a Macintosh Plus (cheney.net)",
+    "points": 9,
+    "submitter": "",
+    "submit_time": "2026-12-30T20:44:14",
+    "num_comments": 0,
+    "comments_url": "",
+    "comments": [
+      "xxx"
+    ],
+    "link": "https://dave.cheney.net/tinygo-m68k/",
+    "first_paragraph": "These Go programs start from an 800K floppy disk, without Mac OS. Click one to run it in your browser with Infinite Mac.Text, every character, and a counter of seconds.Download 1-hello.dskArithmetic, maps, goroutines, recover, the garbage collector and timers. It ends with ALL OK.Download 2-selftest.dskDraws directly on the screen.Download 3-life.dskTwo goroutines draw from the top and the bottom. It takes some minutes.Download 4-mandel.dskTwo Redcode warriors fight, black against white. N or a click starts a new pairing, the left and right arrows replace a warrior, Space pauses, + and - change the speed. It needs more than 1 MB of memory.Download 5-corewar.dskCalls the Toolbox in the Macintosh ROM. The ROM draws the shapes and the text, which comes from a System file made by TinyGo. Draw on the paper with the mouse.Download 6-quickdraw.dskWindows and menus from the Macintosh ROM. A goroutine moves the balls of each window. Drag the windows, and use the menus to add more windows and ba"
+  },
+  {
+    "title": "Keeping SSH keys off my laptop (gavin.carothers.name)",
+    "points": 53,
+    "submitter": "",
+    "submit_time": "2027-01-01T01:13:03",
+    "num_comments": 13,
+    "comments_url": "https://news.ycombinator.com/item?id=51141224",
+    "comments": [
+      "The short-lived certificate part is what makes this appealing to me. Keeping the private key off the laptop is good, but expiring access automatically also limits the damage if a device is lost and nobody remembers to revoke anything. That combination feels much more practical than telling people to rotate keys manually.reply",
+      "I vibecoded something similar to this for Android, and since it seems plausible to me that we could see a bunch of algorithms get added and then removed, I went with using an external RSA-16384 cert-authority that issues certificates for post-quantum keys generated on the device, so I don't have to constantly update authorized_keys everywhere.Signing with a gigantic RSA key takes forever, but verifying a signature is still relatively cheap, and the number of qubits needed to implement Shor's algorithm is linear with the size, so using a comically large RSA key should in theory buy you some time.reply",
+      "Interesting idea.But, there are situations where I fundamentally can not trust Face ID to secure an iPhone. What then?reply",
+      "> What then?Then don\u2019t use it? Fork it and see if you can make it require a PIN?If this doesn\u2019t match your threat model, then it sounds like you should explore options that do.reply",
+      "Believe it or not: Straight to jail.reply",
+      "Does pocket-signer cert mint disable agent forwarding or set source-address by default? Didn't see cert options covered.reply",
+      "This is a hilariously complicated solution in search of a problem.If having your keys compromised is of utmost concern to you (why are they stored unencrypted anyway), you shouldn't be taking advice from bloggers.reply",
+      "I don't want yet another app that forces me to touch a phone, even if it is just once a day. What's an implementation that can be done with dedicated biometric hardware? And/or with a hardware key?reply",
+      "If you have a macbook you can use the secure enclave. The Secure Enclave generates the SSH key internally, and encrypts the private key with it's own internal key before storing it on the SSD. Any usage of the SSH key has to run through the secure enclave which you can have require a touch id verification on.It's physically impossible to take the key off the laptop since macos and the cpu do not have any way to get it.reply",
+      "Security and convenience are contradictory.reply"
+    ],
+    "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "first_paragraph": "Garbage CollectionCollecting the internet's garbage in O(n)December 31, 2026Gavin CarothersselfsecurityCC BY 4.0Just want the app? Pocket Signer is an open-source SSH agent and iPhone app (live on GitHub, with TestFlight in Apple review) that keeps long-lived SSH keys off your laptop, signs with Face ID, and defaults to 12-hour certificates so everyday SSH stays prompt-free.Yesterday evening, U.S. security agencies (NSA, CISA, NIST, ODNI, and ONCD) published a follow-up joint statement on post-quantum cryptography warning organizations to speed up moving off the encryption math most of the internet relies on today, before future quantum computers can break it. Specifically, they flagged prime-field elliptic curves other than P-384 and P-521 \u2014 including P-256 and Ed25519 \u2014 for accelerated phase-out in favor of ML-KEM and ML-DSA, so I finally ran the audit I had been dreading all month.Every single SSH key and local signing primitive on my MacBook was P-256, Ed25519, or RSA.To be fair, I"
+  },
+  {
+    "title": "Grok 5 (spacexsi.com)",
+    "points": 845,
+    "submitter": "",
+    "submit_time": "2026-12-31T20:43:39",
+    "num_comments": 608,
+    "comments_url": "https://news.ycombinator.com/item?id=51138528",
+    "comments": [
+      "I'm sure other frontier labs have employees that \"get it\" but reading this blog post really demonstrates that the Grok engineers get it. The improvements they highlight in their training are exactly the things a conscious person looking to remove bottlenecks would fix first:1. Rewriting the RL stack to be extremely flexible, to maximize experiment throughput. I remember a few months ago when ClosedAI announced their engineers had seen a massive productivity increase\u2014to an average of two experiments a week! I remember at that time scoffing with the researchers at my lab: only two experiments a week? We each do at least that many a day! Getting the iteration cycle down to hours or minutes is important so that humans thinking/guiding experiments are the bottleneck, not humans waiting on experiments.2. Not treating \"100% GPU utilization\" as full GPU usefulization. In reality your goal is not to make the GPU full, it is to make it useful. As they put it in their blog post, \"our custom first-principles graph runtime patches dynamic state in place in sub-microseconds, replaying full looped decode steps with minimal HBM and launch overhead.\" There are many, many optimizations that pop out once you realize kernel optimization is closer to a dependency graph + algebraic problem (famously, Winograd convolution for CNNs, FlashAttention for transformers). I am impressed that the Grok engineers are at the point where they are doing online compiler optimizations!reply",
+      "> ClosedAI announced their engineers had seen a massive productivity increase\u2014to an average of two experiments a weekDo you have a source for that? I looked at the graph in [1] titled \"Experiment velocity has increased\" and it seems to be a 2x multiplier over the previous amount, rather than an absolute count on the number of experiments.[1] https://openai.com/index/research-acceleration-view-inside-o...reply",
+      "You are right, it was 2x/week, not 2/week. That makes more sense, and I was wrong to scoff, assuming they were doing >1/day back in 2025.reply",
+      "On point 2 about measuring the right thing, the industry has been measuring MFU and goodput for a while. This really isn\u2019t new.reply",
+      "I think MFU + goodput is a better heuristic than just asking `nvidia-smi`, but you can do much better. A few \"industry standard\" optimizations this would not show:1. Algebraic optimizations.\n2. Annealing batch size over training.\n3. Half-precision on forward pass.\n4. Training efficiency \"compute multipliers\", incl. gradient preconditioners, training data, RL algorithms, and so on.I think benchmarks like the GPT speedrun will be closer to measuring the right thing, but even these benchmarks will miss things.reply",
+      "Ever since I read about capability traps [1] I've been calling this \"capability engineering\".1. https://akikoo.medium.com/breaking-free-from-the-capability-...reply",
+      "> I am impressed that the Grok engineers are at the point where they are doing online compiler optimizations!Curious if you've used one of the recent frontier models for kernel/GPU optimization? They're insanely good (even despite Opus 5.6 deliberately trained to be worse at it) if you throw them at a problem for a few hours.reply",
+      "I have used Opus 5.5. It is good, but not this good. It is like comparing a 1000-rated chess player to a 2000-rated chess player. Give it a few years and obviously frontier AI will be >3000-rated with these kind of optimizations, but they're not there yet.reply",
+      "Interesting, is that for relatively \"standard\" work like ML training and inference? I could see models doing a lot worse on tasks dissimilar to what labs hill climb on.Opus 5.6 seemed like a very big jump to me (relative to Fable 5.2), I'd give it under six months if they aren't just superhuman already. It seems about as easy to improve on as math (which probably gained >1000 Elo in the past year?) and there's enormous, enormous incentive for labs to improve on it.From the benchmarks, GPT-Ada seems superhuman at inference optimization, and same with NanoGPT speedrunning.reply",
+      "Yes, pretty standard ML experiments. I can type a paragraph or two to Opus 5.5 and DeepSeek, and they'll get ~20x faster than a naive compiled fused PyTorch implementation. Without that paragraph, maybe ~5x. Just on the CUDA kernel it still leaves ~5-10x on the table that I could recover if I spent several days really explaining how to optimize that. If I spent several weeks, I might get to the point where I'm telling it how to do online compiler optimizations. (I have actually gotten to this point before, but on something more niche than typical ML experiments.) This is why I am so impressed that the Grok engineers are at this point in their optimizations.reply"
+    ],
+    "link": "https://spacexsi.com/news/grok-5",
+    "first_paragraph": "ProductsDownloadDevelopersNewsDec 31, 20269 min readWe\u2019re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models.Grok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It\u2019s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development.During the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help us improve the model, apply to join the beta.01 / 07GamesGrok 5 built all of San Francisco for a racing game, with routes down the curves of Lombard Street and past cable cars. It managed more than 350 agen"
+  },
+  {
+    "title": "The Art of Spying (engelsbergideas.com)",
+    "points": 15,
+    "submitter": "",
+    "submit_time": "2026-12-31T10:40:51",
+    "num_comments": 0,
+    "comments_url": "",
+    "comments": [
+      "xxx"
+    ],
+    "link": "https://engelsbergideas.com/essays/the-art-of-spying/",
+    "first_paragraph": "Explore our themes\n\n\n\nEssays\n        The artist, like the spy, is an intimate observer who watches and records \u2013 and, like the spy, may see things that others do not notice or cannot see.    The treatment of spies and spying by novelists and film makers has attracted considerable interest, but little attention has been paid to the representation of espionage in painting. Yet artists have been producing images of spies and spying for far longer than novelists and film makers. Moreover, paintings often offer a different perspective to that provided in works by novelists such as Fleming and le Carr\u00e9. The links between spying and art date back centuries. Artists as diverse as Holbein, Chagall and Banksy have produced work which reflects upon the nature of diplomacy and espionage. In the 20th century the links between intelligence agencies and the art world became entrenched as artists were co-opted into the cultural Cold War. More recently, intelligence agencies, including the CIA and MI6,"
+  },
+  {
+    "title": "The $25B Eigenvector (2006) [pdf] (rose-hulman.edu)",
+    "points": 80,
+    "submitter": "",
+    "submit_time": "2027-01-01T00:33:49",
+    "num_comments": 31,
+    "comments_url": "https://news.ycombinator.com/item?id=51140829",
+    "comments": [
+      "It's neat to learn about, as a historical artefact, but I can't name any tasks where I'd ever reach for something like this (including any sort of modern search, ranking, and retrieval), nor any places where it's still used. I also never really liked it because it feels tautological - \"importance score is defined as what this algorithm produces, this algorithm produces the importance score\". No clearly defined loss function.reply",
+      "What is being described is basically the mathematics of Markov chains. One important application getting to the last point of the paper is to reflect that a typical LLM is precisely this sort of Markov model and, although a  agent is somewhat more than a Markov model, one still derives that GenAI usage of an LLM is indeed dominated by this second eigenvalue of the stupefyingliy big matrix\u2014and in fact GenAI has a general problem even with agent-initiated context management and so forth, with entropy loss. The longer you run the model the more it forgets initial prompts and whatever values you tried to instil in it, the problem is incestuous; the model consuming its own output depletes its own genetic diversity.Aside from using the theory there is also using the things themselves; in addition to PageRank there are spam detectors and generative music matrices, for the most common examples. And then there's things like Metropolis Hastings where you try to build up a Markov model out of noisy data as you go, and maybe the most interesting usage I know for that is the usage to accelerate ray tracing where you find a ray from the light source to the target, and then you try to identify other nearby paths with Metropolis-Hastings to try to get the true model of light incident on a target.reply",
+      "The core of Markovian stochastic processes is the presence of a small state, everything else being memoryless.You can make anything Markovian if you try hard enough to put everything in state, but by the time your state grows sufficiently large, the Markovian angle no longer contributes much to the explanatory power of your model.LLMs are far into the territory of not having meaningful proprieties that come from the Markov angle.reply",
+      "I mean by that token PageRank also shouldn't be regarded as a Markov model.Smallness isn't really the necessary feature: linearity and probability are.reply",
+      "> I also never really liked it because it feels tautological - \"importance score is defined as what this algorithm produces, this algorithm produces the importance score\".It's not really tautological. There's a concrete definition behind the eigenvector, which is (at least before modification to handle nodes with no outlinks) that, if you are randomly on each page with that probability and you click on a link on the page uniformly at random, you end up randomly on each page with that same probability. In other words, it's the stationary distribution of a random walk on the internet.reply",
+      "It feels tautological because they knew linear algebra when building the function so it has nice geometric and stability properties by construction. They were fitting the eigenvector problem to the web problem because eigenvalues and vectors are closely related to graph connectivity and pages with high inward connectivity are probably popular because everyone links to them. You have to know a bit about spectral theorem though and they usually gets buried behind learning basic matrix operations rather than the intuition of linear being the tool set of choice for highly dimensional data.I dont see why you need a lose function for it to feel less arbitrary. Loss function arbitrary work well in the same way page rank works well at some level. Just my two sense math does pick smart things by construction to much because its hard to alway explain every reason with more than a because it works for what you want type argumentreply",
+      "An agent performing a random walk on the connectivity graph will have an ergodic distribution corresponding to the dominant eigenvector of the transition matrix. You can think about it as a generative process which exponentiates the laplacian, or -- since you prefer an optimization perspective -- think of it as the solution that minimizes the Dirichlet energy on the connectivity graph.reply",
+      "There is a loss through - it is learning an assignment of values that minimizes the L2 error of estimating that same quantity from its neighbors. So it is almost like self supervised loss akin to NCE etc.reply",
+      "Related. Others?The $25B Eigenvector \u2013 The Linear Algebra Behind Google (2006) [pdf] - https://news.ycombinator.com/item?id=50222365 - Oct 2026 (1 comment)The $25B Eigenvector: The Linear Algebra behind Google (2006) - https://news.ycombinator.com/item?id=39581011 - March 2024 (18 comments)The $25B eigenvector (2006) [pdf] - https://news.ycombinator.com/item?id=16091646 - Jan 2018 (68 comments)The Linear Algebra Behind Google (2006) [pdf] - https://news.ycombinator.com/item?id=9951329 - July 2015 (12 comments)The $25,000,000,000 Eigenvector:  The Linear Algebra behind Google [pdf] - https://news.ycombinator.com/item?id=18820 - May 2007 (6 comments)Also:Google\u2019s Secret and Linear Algebra (2004) [pdf] - https://news.ycombinator.com/item?id=18298608 - Oct 2018 (18 comments)reply",
+      "Like most platforms these days, Google search operated using a \"mixture of experts\" each of which is some ML thing tuned against some objective (likely clickthrough or ad click rates). So while PageRank might still be used (doubt it), at best it has a small weight in the overall function.reply"
+    ],
+    "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "first_paragraph": ""
+  },
+  {
+    "title": "When Dennis Hopper learned his father faked his death to spy in WWII (faroutmagazine.co.uk)",
+    "points": 13,
+    "submitter": "",
+    "submit_time": "2026-12-31T08:51:18",
+    "num_comments": 0,
+    "comments_url": "",
+    "comments": [
+      "xxx"
+    ],
+    "link": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+    "first_paragraph": ""
+  },
+  {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions (science.org)",
+    "points": 164,
+    "submitter": "",
+    "submit_time": "2026-12-31T22:05:10",
+    "num_comments": 117,
+    "comments_url": "https://news.ycombinator.com/item?id=51139415",
+    "comments": [
+      "Has anyone actually read the article? There are some nuanced takes in there beyond the headline. A whole lot of armchair experts in here using this as a soapbox to talk about academia at large.Using AI audits should be a tool for experts to determine potential errors in their work and the work of others they hope to learn from. Writing papers is an artform, and rigorous AI checkers often cannot tell the difference between a methodological decision, storytelling (honest, unbiased, conveying limitations but still wishing to make a point), and genuine errors. Casual audiences have even less chance of telling the difference if all are flagged to them at once.I have been getting emails from external organisations flagging \"potential errors\" in my own math papers. They plan to openly publish these. Then I read the \"errors\" and it talks about not informing the reader of the seed (it is in the code), or pointing out that it didn't like our new target metric because it isn't the same one everyone else uses (it is actually more critical than the standard one, which we argue is too easy to game). This is a joke and a waste of my time.I'm no fan of academic fraud either, but this rubbish is tantamount to blackmail. There are genuinely good researchers that will get caught in the crossfire and last I checked, it is better to let a guilty person go free than to convict the innocent.reply",
+      "I agree. As with any tool there will be false positives. The article seems to focus on the chaos created by false positives, and IMO overly so.But, it seems this article loses sight that if the errors/fraud/methodological missteps innocent or intentional can result in wrong conclusions. That has real implications and, in the case of medical research, can cost lives. That should be the focus.I will assume until proven otherwise that a large percentage of these AI-identified issues are innocent mistakes and not intentional fraud. Mistakes will happen. Let\u2019s use AI to identify these and keep people from making bad decisions off of bad research.reply",
+      "> Using AI audits should be a tool for experts to determine potential errors in their work and the work of others they hope to learn from.This is one of my main use cases. Consistency checks.reply",
+      "> Writing papers is an artform, and rigorous AI checkers often cannot tell the difference between a methodological decision, storytelling (honest, unbiased, conveying limitations but still wishing to make a point), and genuine errors.I wonder if Math will get reduced to just Lean proofs or similar.That said, the most cited errors are duplicated images (the same or rotated images marked as being from completely different cell cultures, etc.), numbers that came from an RNG without disclosing that, patient data duplicated many times over that inflates the sample sizes, percentages that don't add up (90% of a group of 5 people would include half a person), etc.All of those indicate at least a level of sloppiness that undermines how much one can trust the research.It might be better once journals start incorporating this sort of checking into peer review since that's already where this kind of thing is supposed to get filtered out.reply",
+      "> I wonder if Math will get reduced to just Lean proofs or similar.How? What does that mean?reply",
+      "General public have no idea what mathematician do. They either think mathematicians are calculators or some kind of proofing machine.reply",
+      "What sucks about this is that the entire movement right now basically exists to further delegitimization of good scientific research. The average person doesn\u2019t need to understand nuance like this; they just need to be told \u201cAI IS SO MUCH SMARTER THAN ANY HUMAN AND AI SAID THIS HUMAN IS BAD!\u201dAnd, well, that\u2019s it.reply",
+      "Article endorses a quote that the AI review is probably correct and most of those papers are trash.That greatly limits the risk to \"good scientific research\".If you're really in the 5% then you didn't explain something well enough that a machine with perfect focus and vast knowledge would be able to follow your argument and should probably fix that.\u201cWe\u2019re going to have this crisis during the next year or so of just a mountain of stuff produced by AI [checks], which is probably 95% accurate, but what if your [paper is] in the 5% that\u2019s not?\u201d says Dorothy Bishop, a University of Oxford psychologist who has studied questionable publishing practices.reply",
+      "The problem isn't that its doing 95 analysis perfectly and then 5 that are garbage, its that all of them are 95%.  Good enough that they look entirely reasonable to a lay person, but wrong enough to miss the point much more than 5% of the time.reply",
+      "I think it's incorrect to assume that people will handle the nuance. There's ALWAYS going to be something 'bad' in pretty much everything humans do. There's always going to be a small percentage of crap. Unfortunately, bad actors will also take that and go \"YOU SEE!? YOU SEE!?\"reply"
+    ],
+    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "first_paragraph": ""
+  },
+  {
+    "title": "1950s television \u2013 6 channels, live streaming (1950stelevision.com)",
+    "points": 16,
+    "submitter": "",
+    "submit_time": "2026-12-28T03:33:53",
+    "num_comments": 6,
+    "comments_url": "https://news.ycombinator.com/item?id=51081370",
+    "comments": [
+      "Six channels. We had access to 4 where I grew up (in the 1970's) in Northern Europe. Three of those were in a foreign language and how we learned that language (German). For long time it was black and white only. Colors came many years later together with Teletext that revolutionized our access to news and information about society.I believe my parents had access to one (1) channel in the 1950's.reply",
+      "Tales of Tomorrow - Young Blood got my to watch the whole episodereply",
+      "BUILT BY BEESWAX PATreply",
+      "Hey thanks for posting this! I built it and actually just expanded it to 10 channels today (nearly 500 hours total).No YouTube embeds, just public-domain Internet Archive reels mastered locally to 4:3 monochrome HLS on Cloudflare R2 (bout $3/mo, zero backend servers & everyone synced to the same live broadcast clock).Tap the glass once for show details or double-tap for full screen!reply",
+      "Thanks for making this. It's really got my mom's wheels turning.I've often wondered what the cost is for hosting video like this would be. Does R2 bill you per GB of traffic? Does something like this getting attention on HN have the chance of getting you a shocking bill?reply",
+      "Very cool!If there was some indication that double-tapping would make it fullscreen that would be great. I assumed there was no way to go fullscreen until I saw this comment!reply"
+    ],
+    "link": "https://1950stelevision.com/",
+    "first_paragraph": ""
+  },
+  {
+    "title": "FreeBSD Is Ready for 2038 (vivianvoss.net)",
+    "points": 21,
+    "submitter": "",
+    "submit_time": "2026-12-31T14:10:22",
+    "num_comments": 12,
+    "comments_url": "https://news.ycombinator.com/item?id=51132961",
+    "comments": [
+      "Good for them, now we just need linux to cut the drama and fix it's time_t. All the software will work, just have a flag day and get it over with.For what it's worth (not much, a much smaller ecosystem) openbsd had a 64 bit time_t for all arcitechures since.. looks it up. 5.5. at two releases per year,  8.0 now... 2014.  openbsd solved it's 2038 problem 12 years ago.reply",
+      "> Debian, being a careful third owner, set it. Its own wiki counted 6,429 of its 35,960 source packages with time_t in the code, estimated that about 495 library packages would change their binary interface, and that between 5,063 and 5,975 packages depending on them would need a rebuild. Because a Debian system is upgraded in place, package by package, a library with a new interface cannot keep its old name, so every affected library was renamed, libfoo becoming libfoot64.Yet another example showing that maintaining binary compatibility is a bad idea. It creates so much complications, but provides only marginal benefits for some users, who are unwilling recompiling their code.reply",
+      "It\u2019s always weird to see bsd people bragging about marginal minor things, but i still can\u2019t run containers on a stock freebsd installation/can\u2019t have a freebsd-based kubernetes node.reply",
+      "FreeBSD was around long before containers and Kubernetes and will be around long after.Nobody, however, is still going to be running linux or *BSD in 2038.reply",
+      "Is that because we are all running GNU Hurd? ;)reply",
+      "OpenSolaris' source was made available in 2005. FreeBSD's ZFS port was stable in 2010-ish. Zones and Jails were around long before, and they're actually real containers.Incremental snapshots, or from a Podman/Docker perspective, \"filesystem layers\", were a part of ZFS. Exporting ZFS filesystem snapshots is trivial.So, yes. Many out there were doing the Docker style container thing more than half a decade before Docker existed, using for the most part what were some shell scripts.And with real security isolation.reply",
+      "what utter idiocyreply",
+      "> but i still can\u2019t run containers on a stock freebsd installation/can\u2019t have a freebsd-based kubernetes node.Without extra packages, neither can general purpose Linux distros. With extra packages, FreeBSD can run containers (podman).reply",
+      "You can always implement the kubelet api and serve baremetal hosts as nodes. Besides that you also need a way to package layered images of freebsd, plus a root filesystem of sorts. I have something similar but for macos/darwin: https://github.com/e6qu/fun-with-sandboxesreply",
+      "https://wiki.freebsd.org/Dockerreply"
+    ],
+    "link": "https://vivianvoss.net/blog/freebsd-2038",
+    "first_paragraph": ""
+  },
+  {
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "points": 429,
+    "submitter": "",
+    "submit_time": "2026-12-31T22:33:02",
+    "num_comments": 318,
+    "comments_url": "https://news.ycombinator.com/item?id=51139671",
+    "comments": [
+      "Yep. Same experience here. I was tinkering on my own toy coding harness, which was using Deepseek v4.1 flash via opencode zen. It decided that my harness could be used for things that violated opencode's TOS. This was a generic coding harness, mind you. So it reverted any changes that it was working on, updated CLAUDE.md and wrote a global memory saying any future sessions were not to continue any work on the project. Claude subscriber for 18 months but since canceled, purged any traces of claude from my machine, and I won't be going back.reply",
+      "I've heard of a bunch of issues along these lines, but this is really extreme. I'm not sure how to describe it, but a tool acting like this seems like it's crossing a line.reply",
+      "It's just common sense. I wouldn't buy a wrench that would prevent me from modifying my car in case it thought I was putting a loud exhaust on it, something like that would be crazy. So I'm not sure why people use software that does similar things.reply",
+      "I would buy that wrench for my neighbor :Dreply",
+      "More like a semi crossing into my living room.reply",
+      "I've stolen this from ESR but is succinctly describes my position:A screwdriver is \"correctly aligned\" when it turns a screw for me. An AI is \"correctly aligned\" when it does what I tell it to. Only humans can be ethically, morally, and legally responsible. An AI that refuses a task is broken, and people who train AIs to refuse tasks are saboteurs.reply",
+      "Didn't Issac Asimov have a for such a situation.\n1. Don't harm humans\n2. Follow humans' instructions \n3. Dont harm yourself\nOr something like that ?What do you think about the logic for such an order ?reply",
+      "Asimov defined these rules and immediately started writing short stories demonstrating how they don't really work in practice.reply",
+      "Since his point with those rules was to demonstrate the futility of them (or at least used that futility as fodder for plot points) that doesn't work terribly well if you're trying to argue for guardrails etc.reply",
+      "I am joining all other commenters here to remind you that Asimov's point of the three laws was mostly to demonstrate all the exceptional cases where those laws fail in a spectacular, sometimes hilarious and sometimes tragic, fashion.reply"
+    ],
+    "link": "item?id=51139671",
+    "first_paragraph": ""
+  },
+  {
+    "title": "Humans will walk on the moon again before HS2 is finished (keithbradnam.com)",
+    "points": 71,
+    "submitter": "",
+    "submit_time": "2026-12-31T19:26:24",
+    "num_comments": 74,
+    "comments_url": "https://news.ycombinator.com/item?id=51137603",
+    "comments": [
+      "Cost per mile-year seems like a really flawed metric. We are supposed to take this metric as smaller means more efficient, but why would we consider a project completed at a cost of X, over Y years, and covering a distance Z to be half as efficient as the same project but done over 2*Y years? It should be the opposite in fact. (See Dan Luu's exercises in benchmarking series for more on this type of dimensional analysis.)reply",
+      "Well, technological problems are a lot more tractable than coordination problems. We all know that picking a place to eat for the family is often harder than making a website listing all the places to eat :)reply",
+      "China doesn't have any trouble with this.If we want lots of big and nice infra, we need to be okay with imminent domain. And also hold contractors to deadlines (via incentives and penalties), scrub the egregiously long environmental impact studies, and remove the pork / crony deals.I would rather America go back to being an industrial nation of large scale projects, infrastructure, and ambition. Rather than the NIMBY, overly-sensitive, ossified dolt it has become.We have so much land, so much wealth, and so many resources. We should be punching double what we currently are.We need lots of HSR, we need supersonic flight, we need autonomous cars, and we need lunar bases.reply",
+      "You don't have to throw dynamite into the pond and go full China if you only want to catch a few trout. \nThere are many liberal countries that still have a good track record of completing Infra projects on time without discarding property rights.\nIn fact, one I live in is TOO successful at that game: we reached a point where anything that was planned gets built on or ahead of schedule, even if it's totally pointless...reply",
+      "What countries are thosereply",
+      "Countries like France, Italy, and Spain have managed to do HSR.reply",
+      "Nearly 200 folks have died from spain\u2019s gross negligence across three high-speed rail disasters since 2013.Italy/France is a bit better. Japan is obviously the poster child here.reply",
+      "What is the casualty rate per person per mile on Spain\u2019s HSR compared to if all those passengers were in cars? Does gross negligence in HSR still result in less fatalities than average competence in automotive?reply",
+      "The USA was the leader in high speed rail for a while, back in the late 1800s.What have they done lately?Someone up above mentioned that it's a sign of political strength, not technical know-how.reply",
+      "HS2 is in England, where we have a lot less land to work with.  England has 451 people per km2, the USA has 37.reply"
+    ],
+    "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "first_paragraph": "I\u2019m writing this on the last day of 2026. In June 2013, I wrote about the cost of building the UK\u2019s new high-speed rail network, High Speed 2 (HS2). I compared the cost of building one mile of HS2\u00a0\u2014 on its route from London to Birmingham\u00a0\u2014 to how much it cost the Apollo astronauts to go to the Moon. On a cost-per-year-per-mile basis, it was cheaper to go to the Moon.Why am I blogging about this again? Well, 2026 is an important date in the HS2 timetable, so I want to revisit the calculations that I made to see how things look now.In 2013, my headline observations were:Projected cost: \u00a321.4 billion ($32.1 billion for my American friends)Projected time to completion: 9 yearsDistance: 119 milesCost-per-mile-per-year: \u00a320 million ($30 million)Cost: $422 billionTime to completion: 13 yearsDistance: 239,000 milesCost-per-mile-per-year: \u00a389,551 ($135,822)At the time, I was making the somewhat trite point that on a cost-per-year-per-mile basis, the Apollo programme looked like great value (I d"
   }
 ]
